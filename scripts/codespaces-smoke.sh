@@ -9,7 +9,7 @@ export PATH="$HOME/.local/bin:$PATH"
 echo "=== specs ==="
 nproc
 free -h
-df -h .
+df -h . /tmp
 
 echo "=== docker daemon ==="
 docker version --format 'client {{.Client.Version}} server {{.Server.Version}}' || {
