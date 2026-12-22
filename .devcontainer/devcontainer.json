@@ -1,0 +1,1 @@
+{"features":{"ghcr.io/devcontainers/features/docker-in-docker:2":{}},"hostRequirements":{"cpus":8,"memory":"32gb","storage":"64gb"},"image":"mcr.microsoft.com/devcontainers/python:3.12","name":"ple-codespaces-smoke","postCreateCommand":"curl -LsSf https://astral.sh/uv/install.sh | sh && echo 'uv installed; run: bash scripts/codespaces-smoke.sh'"}
