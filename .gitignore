@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Never commit keys to this public repo. A BYO-key local run keeps its key in
+# an env file outside the entry; see README.md.
+.env
+*.env
