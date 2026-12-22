@@ -34,5 +34,10 @@ harbor --version || true
 echo "=== kit validate (no docker needed) ==="
 cd /tmp/ple-kit && uv run python -m kit validate "$OLDPWD" || true
 
+echo "=== disk audit ==="
+df -h .
+sudo du -sh /var/lib/docker /usr/local/lib /usr/lib /opt /home/* /workspaces/* 2>/dev/null | sort -h
+docker system df || true
+
 echo "SMOKE DONE: docker, bind mounts and harbor work in this codespace."
 echo "Next stage needs HF_TOKEN + GEMINI_API_KEY in an env file outside the repo."
