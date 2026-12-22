@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Auto-run on codespace start (SSH tunnel from Muse VM is blocked).
+# Runs the smoke test, commits the log to this branch, pushes.
+set -u
+cd "$(dirname "$0")/.."
+export PATH="$HOME/.local/bin:$PATH"
+LOG="smoke-log.txt"
+{
+  echo "job run: $(date -u +%FT%TZ) host=$(hostname) user=$(whoami)"
+  bash scripts/codespaces-smoke.sh
+  echo "smoke exit: $?"
+} > "$LOG" 2>&1
+git config user.name "Muse (codespace job)"
+git config user.email "Toby001@users.noreply.github.com"
+git add "$LOG"
+if git diff --cached --quiet; then
+  echo "log unchanged, nothing to push"
+else
+  git commit -m "Codespace smoke log $(date -u +%FT%TZ)" && git push origin HEAD:codespaces-smoke
+fi
