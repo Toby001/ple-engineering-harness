@@ -5,6 +5,10 @@ set -u
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.local/bin:$PATH"
 LOG="smoke-log.txt"
+if ! docker info >/dev/null 2>&1; then
+  sudo dockerd > /tmp/dockerd.log 2>&1 &
+  for i in $(seq 1 30); do docker info >/dev/null 2>&1 && break; sleep 2; done
+fi
 {
   echo "job run: $(date -u +%FT%TZ) host=$(hostname) user=$(whoami)"
   bash scripts/codespaces-smoke.sh
