@@ -1,12 +1,12 @@
-job run: 2026-12-23T10:17:32Z host=codespaces-61cdd4 user=vscode
+job run: 2026-12-23T10:27:22Z host=codespaces-0434d1 user=vscode
 === specs ===
 4
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.3Gi       214Mi        58Mi        14Gi        14Gi
+Mem:            15Gi       1.4Gi       184Mi        58Mi        14Gi        14Gi
 Swap:             0B          0B          0B
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/loop4       32G   21G  9.0G  70% /workspaces
-/dev/sda1       118G  2.6G  109G   3% /tmp
+/dev/sdb1       118G  2.8G  109G   3% /tmp
 === docker daemon ===
 client 29.10.2 server 29.10.2
 === bind mount write from container ===
@@ -23,31 +23,31 @@ bind-ok
 MemTotal:       16377400 kB
 === kit clone + harbor ===
 Cloning into '/tmp/ple-kit'...
-Resolved 93 packages in 630ms
-Downloading tiktoken (1.1MiB)
-Downloading litellm (47.1MiB)
+Resolved 93 packages in 692ms
 Downloading harbor (1.7MiB)
+Downloading hf-xet (4.2MiB)
+Downloading openai (2.7MiB)
+Downloading botocore (16.9MiB)
+Downloading tokenizers (3.2MiB)
+Downloading tiktoken (1.1MiB)
 Downloading pydantic-core (2.2MiB)
 Downloading aiohttp (1.8MiB)
-Downloading pygments (1.2MiB)
-Downloading botocore (16.9MiB)
-Downloading openai (2.7MiB)
-Downloading hf-xet (4.2MiB)
 Downloading cryptography (4.7MiB)
-Downloading tokenizers (3.2MiB)
+Downloading litellm (47.1MiB)
+Downloading pygments (1.2MiB)
  Downloaded tiktoken
  Downloaded pygments
  Downloaded aiohttp
- Downloaded pydantic-core
  Downloaded harbor
- Downloaded openai
+ Downloaded pydantic-core
  Downloaded tokenizers
  Downloaded hf-xet
  Downloaded cryptography
+ Downloaded openai
  Downloaded botocore
  Downloaded litellm
-Prepared 93 packages in 1.75s
-Installed 93 packages in 320ms
+Prepared 93 packages in 1.24s
+Installed 93 packages in 322ms
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
  + aiosignal==1.4.0
@@ -149,12 +149,12 @@ Creating virtual environment at: .venv
 warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
          If the cache and target directories are on different filesystems, hardlinking may not be supported.
          If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
-Installed 17 packages in 67ms
+Installed 17 packages in 62ms
 ok: ple-eng-verify, gemini/gemini-3.5-flash-lite; egress generativelanguage.googleapis.com:443
 note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md); a local run reads GEMINI_API_KEY from the environment or --env-file
 === disk audit ===
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/sda1       118G  2.7G  109G   3% /tmp
+/dev/sdb1       118G  2.8G  109G   3% /tmp
 16K	/opt
 424K	/workspaces/ple-engineering-harness
 90M	/usr/local/lib
