@@ -15,7 +15,7 @@ if ! docker info >/dev/null 2>&1; then
     fi
     mount --make-rshared / || true
   '
-  sudo dockerd --storage-driver=fuse-overlayfs --data-root=/tmp/docker-data --exec-opt native.cgroupdriver=cgroupfs --dns 8.8.8.8 --dns 1.1.1.1 > /tmp/dockerd.log 2>&1 &
+  sudo dockerd --storage-driver=fuse-overlayfs --data-root=/tmp/docker-data --exec-opt native.cgroupdriver=cgroupfs --dns 8.8.8.8 --dns 1.1.1.1 --dns-search . --dns-opt ndots:0 --dns-opt timeout:5 --dns-opt attempts:2 > /tmp/dockerd.log 2>&1 &
   for i in $(seq 1 30); do sudo docker info >/dev/null 2>&1 && break; sleep 2; done
   sudo chmod 666 /var/run/docker.sock || true
 fi
