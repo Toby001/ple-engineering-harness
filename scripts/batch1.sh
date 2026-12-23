@@ -50,7 +50,7 @@ echo "=== network probe ==="
 cat /etc/resolv.conf; env | grep -i proxy | sed 's/=.*/=set/'
 docker run --rm alpine sh -c 'cat /etc/resolv.conf; nslookup deb.debian.org; ping -c1 -W2 8.8.8.8' || true
 docker run --rm --network host alpine sh -c 'cat /etc/resolv.conf; nslookup deb.debian.org' || true
-docker run --rm python:3.12-slim sh -c 'ls -l /etc/resolv.conf; python3 -c "import socket; print(socket.gethostbyname(\"deb.debian.org\"))"; apt-get -o Acquire::ForceIPv4=true update; echo APT4:$?; getent hosts deb.debian.org; getent ahostsv4 deb.debian.org' 2>&1 | tail -15 || true
+docker run --rm python:3.12-slim sh -c 'env | grep -i proxy; cat /etc/nsswitch.conf 2>/dev/null | grep hosts; ls -l /etc/hosts /etc/resolv.conf; echo "151.101.2.132 deb.debian.org" >> /etc/hosts && echo hosts-write-ok; cat /etc/hosts; getent hosts deb.debian.org; apt-get update; echo APT:$?' 2>&1 | tail -25 || true
 iptables -L -n 2>/dev/null | head -20; sudo iptables -t nat -L -n 2>/dev/null | head -20
 echo "=== docker run probe ==="
 docker run --rm --cpus 4 --memory 17179869184 --pids-limit 4096 --ulimit fsize=8589934592 -v "$ENTRY:/mnt/src:ro,z" alpine ls /mnt/src || true
