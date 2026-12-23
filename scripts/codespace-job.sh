@@ -5,7 +5,7 @@ set -u
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.local/bin:$PATH"
 if ! docker info >/dev/null 2>&1; then
-  sudo dockerd --storage-driver=fuse-overlayfs --data-root=/tmp/docker-data > /tmp/dockerd.log 2>&1 &
+  sudo dockerd --storage-driver=fuse-overlayfs --data-root=/tmp/docker-data --exec-opt native.cgroupdriver=cgroupfs > /tmp/dockerd.log 2>&1 &
   for i in $(seq 1 30); do sudo docker info >/dev/null 2>&1 && break; sleep 2; done
   sudo chmod 666 /var/run/docker.sock || true
 fi
