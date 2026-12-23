@@ -11,4 +11,5 @@ model_api: gemini/gemini-3.5-flash-lite
 install: >-
   uv venv --python 3.12 /opt/harness/venv
   && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+  && sync && find /opt/harness -exec touch -d @1000000000 {} +
 serve: /opt/harness/venv/bin/python {src}/serve.py
