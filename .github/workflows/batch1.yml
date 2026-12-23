@@ -1,0 +1,42 @@
+name: batch1
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  batch1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codespaces-smoke
+      - name: Runner info
+        run: |
+          nproc; free -h; df -h /; docker version; docker info --format '{{.NCPU}} {{.MemTotal}}'
+      - name: Install uv
+        run: curl -LsSf https://astral.sh/uv/install.sh | sh
+      - name: Run Batch 1
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          bash scripts/batch1.sh > batch1-log.txt 2>&1 || true
+          tail -60 batch1-log.txt
+      - name: Commit results back
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add batch1-log.txt artifacts 2>/dev/null || git add batch1-log.txt
+          git commit -m "Actions Batch1 log $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git push origin HEAD:codespaces-smoke
+      - name: Upload run detail
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: batch1-detail
+          path: |
+            batch1-log.txt
+            artifacts
+          if-no-files-found: ignore
