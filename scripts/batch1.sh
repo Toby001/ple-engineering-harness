@@ -23,15 +23,17 @@ echo "eval exit: $?"
 # Compose build network has no DNS in nested Docker: pre-build task images
 # with host networking so layer cache serves the compose build, then rerun.
 if grep -q '"measured": false' /tmp/batch1-run/results.json 2>/dev/null; then
-  echo "=== prebuilding task images (host network) ==="
-  for d in /tmp/batch1-run/tasks/*/environment; do
-    [ -f "$d/Dockerfile" ] || continue
-    echo "--- $d"
-    DOCKER_BUILDKIT=0 docker build -t ple-task-prebuild "$d" 2>&1 | tail -5
+  echo "=== patching task Dockerfiles (hosts entry for apt) ==="
+  rm -rf /tmp/tasks-patched && cp -r /tmp/batch1-run/tasks /tmp/tasks-patched
+  for f in /tmp/tasks-patched/*/environment/Dockerfile; do
+    [ -f "$f" ] || continue
+    sed -i 's|apt-get update|echo "151.101.2.132 deb.debian.org" >> /etc/hosts \&\& apt-get -o Acquire::ForceIPv4=true update|g' "$f"
+    grep -n "deb.debian" "$f" | head -2
   done
-  echo "=== rerun after prebuild ==="
+  echo "=== rerun with patched tasks-dir ==="
   time uv run python eval/run.py "$ENTRY" --env-file /tmp/local.env \
     --tasks wind-diaphragm-shear --trials 1 --attempts 1 \
+    --tasks-dir /tmp/tasks-patched \
     --out /tmp/batch1-run2
   echo "rerun exit: $?"
   cp /tmp/batch1-run2/results.json /tmp/batch1-run/results.json 2>/dev/null || true
