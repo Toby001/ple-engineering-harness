@@ -20,6 +20,10 @@ time uv run python eval/run.py "$ENTRY" --env-file /tmp/local.env \
   --tasks wind-diaphragm-shear --trials 1 --attempts 1 \
   --out /tmp/batch1-run
 echo "eval exit: $?"
+echo "=== build logs ==="
+find ~/.cache/plebench /tmp -name build.log -mmin -30 2>/dev/null | while read -r f; do echo "--- $f"; tail -30 "$f"; done
+echo "=== docker run probe ==="
+docker run --rm --cpus 4 --memory 17179869184 --pids-limit 4096 --ulimit fsize=8589934592 -v "$ENTRY:/mnt/src:ro,z" alpine ls /mnt/src || true
 echo "=== results.json ==="
 cat /tmp/batch1-run/results.json 2>/dev/null || echo "no results.json"
 df -h /tmp "$ENTRY" | tail -3
