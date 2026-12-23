@@ -44,6 +44,10 @@ tail -60 /tmp/batch1-run/attempt1/harbor.log 2>/dev/null || echo none
 echo "=== job exception files ==="
 find /tmp/batch1-run -name "*.txt" -o -name "*exception*" 2>/dev/null | head -20
 grep -rl "RuntimeError" /tmp/batch1-run/attempt1/jobs 2>/dev/null | head -5 | while read -r f; do echo "--- $f"; tail -40 "$f"; done
+echo "=== network probe ==="
+cat /etc/resolv.conf; env | grep -i proxy | sed 's/=.*/=set/'
+docker run --rm alpine sh -c 'cat /etc/resolv.conf; nslookup deb.debian.org; ping -c1 -W2 8.8.8.8' || true
+docker run --rm --network host alpine sh -c 'cat /etc/resolv.conf; nslookup deb.debian.org' || true
 echo "=== docker run probe ==="
 docker run --rm --cpus 4 --memory 17179869184 --pids-limit 4096 --ulimit fsize=8589934592 -v "$ENTRY:/mnt/src:ro,z" alpine ls /mnt/src || true
 echo "=== results.json ==="
