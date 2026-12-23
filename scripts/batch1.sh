@@ -20,6 +20,23 @@ time uv run python eval/run.py "$ENTRY" --env-file /tmp/local.env \
   --tasks wind-diaphragm-shear --trials 1 --attempts 1 \
   --out /tmp/batch1-run
 echo "eval exit: $?"
+# Compose build network has no DNS in nested Docker: pre-build task images
+# with host networking so layer cache serves the compose build, then rerun.
+if grep -q '"measured": false' /tmp/batch1-run/results.json 2>/dev/null; then
+  echo "=== prebuilding task images (host network) ==="
+  for d in /tmp/batch1-run/tasks/*/environment; do
+    [ -f "$d/Dockerfile" ] || continue
+    echo "--- $d"
+    docker build --network host -t ple-task-prebuild "$d" 2>&1 | tail -5
+  done
+  echo "=== rerun after prebuild ==="
+  time uv run python eval/run.py "$ENTRY" --env-file /tmp/local.env \
+    --tasks wind-diaphragm-shear --trials 1 --attempts 1 \
+    --out /tmp/batch1-run2
+  echo "rerun exit: $?"
+  cp /tmp/batch1-run2/results.json /tmp/batch1-run/results.json 2>/dev/null || true
+  cp /tmp/batch1-run2/attempt1/harbor.log /tmp/batch1-run/attempt1/harbor.log 2>/dev/null || true
+fi
 echo "=== build logs ==="
 find ~/.cache/plebench /tmp -name build.log -mmin -30 2>/dev/null | while read -r f; do echo "--- $f"; tail -30 "$f"; done
 echo "=== harbor log tail ==="
