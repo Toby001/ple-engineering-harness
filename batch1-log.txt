@@ -1,15 +1,15 @@
-batch1 start: 2026-12-23T08:01:55Z
+batch1 start: 2026-12-23T08:06:38Z
 secret present: GEMINI_API_KEY
 secret present: HF_TOKEN
 note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
 downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/vscode/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
-Fetching 65 files:   0%|          | 0/65 [00:00<?, ?it/s]Fetching 65 files:   2%|▏         | 1/65 [00:00<00:08,  7.16it/s]Fetching 65 files:   5%|▍         | 3/65 [00:00<00:04, 13.03it/s]Fetching 65 files:  14%|█▍        | 9/65 [00:00<00:02, 25.86it/s]Fetching 65 files:  25%|██▍       | 16/65 [00:00<00:01, 30.93it/s]Fetching 65 files:  35%|███▌      | 23/65 [00:00<00:01, 35.09it/s]Fetching 65 files:  46%|████▌     | 30/65 [00:00<00:00, 36.94it/s]Fetching 65 files:  58%|█████▊    | 38/65 [00:01<00:00, 39.96it/s]Fetching 65 files:  71%|███████   | 46/65 [00:01<00:00, 43.34it/s]Fetching 65 files:  83%|████████▎ | 54/65 [00:01<00:00, 45.85it/s]Fetching 65 files:  95%|█████████▌| 62/65 [00:01<00:00, 47.07it/s]Fetching 65 files: 100%|██████████| 65/65 [00:01<00:00, 38.74it/s]
+Fetching 65 files:   0%|          | 0/65 [00:00<?, ?it/s]Fetching 65 files:   2%|▏         | 1/65 [00:00<00:08,  7.95it/s]Fetching 65 files:   6%|▌         | 4/65 [00:00<00:03, 18.65it/s]Fetching 65 files:  14%|█▍        | 9/65 [00:00<00:01, 29.94it/s]Fetching 65 files:  20%|██        | 13/65 [00:00<00:01, 30.98it/s]Fetching 65 files:  28%|██▊       | 18/65 [00:00<00:01, 36.70it/s]Fetching 65 files:  35%|███▌      | 23/65 [00:00<00:01, 40.43it/s]Fetching 65 files:  43%|████▎     | 28/65 [00:00<00:00, 38.98it/s]Fetching 65 files:  51%|█████     | 33/65 [00:00<00:00, 40.06it/s]Fetching 65 files:  60%|██████    | 39/65 [00:01<00:00, 41.54it/s]Fetching 65 files:  69%|██████▉   | 45/65 [00:01<00:00, 45.29it/s]Fetching 65 files:  77%|███████▋  | 50/65 [00:01<00:00, 43.76it/s]Fetching 65 files:  85%|████████▍ | 55/65 [00:01<00:00, 44.99it/s]Fetching 65 files:  94%|█████████▍| 61/65 [00:01<00:00, 42.71it/s]Fetching 65 files: 100%|██████████| 65/65 [00:01<00:00, 40.10it/s]
 building ple-eng-verify ...
 Docker failed: Docker could not start the builder container (exit 125): Run 'docker run --help' for more information
 
-real	2m30.414s
-user	0m37.017s
-sys	1m1.512s
+real	2m26.709s
+user	0m36.782s
+sys	0m58.067s
 eval exit: 1
 === build logs ===
 --- /home/vscode/.cache/plebench/ple-eng-verify/build.log
@@ -23,6 +23,6 @@ Run 'docker run --help' for more information
 === results.json ===
 no results.json
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/sda1       118G  5.6G  106G   6% /tmp
+/dev/sda1       118G  5.7G  106G   6% /tmp
 /dev/loop4       32G  2.6G   28G   9% /workspaces
 batch1 exit: 0
