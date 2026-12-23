@@ -1,28 +1,42 @@
-batch1 start: 2026-12-23T08:11:18Z
+batch1 start: 2026-12-23T08:16:44Z
 secret present: GEMINI_API_KEY
 secret present: HF_TOKEN
 note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
 downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/vscode/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
-Fetching 65 files:   0%|          | 0/65 [00:00<?, ?it/s]Fetching 65 files:   2%|▏         | 1/65 [00:00<00:09,  6.58it/s]Fetching 65 files:  11%|█         | 7/65 [00:00<00:01, 31.55it/s]Fetching 65 files:  17%|█▋        | 11/65 [00:00<00:01, 30.40it/s]Fetching 65 files:  23%|██▎       | 15/65 [00:00<00:01, 31.05it/s]Fetching 65 files:  34%|███▍      | 22/65 [00:00<00:01, 34.56it/s]Fetching 65 files:  45%|████▍     | 29/65 [00:00<00:00, 37.37it/s]Fetching 65 files:  54%|█████▍    | 35/65 [00:00<00:00, 41.64it/s]Fetching 65 files:  62%|██████▏   | 40/65 [00:01<00:00, 42.26it/s]Fetching 65 files:  69%|██████▉   | 45/65 [00:01<00:00, 39.91it/s]Fetching 65 files:  78%|███████▊  | 51/65 [00:01<00:00, 41.86it/s]Fetching 65 files:  88%|████████▊ | 57/65 [00:01<00:00, 44.68it/s]Fetching 65 files:  95%|█████████▌| 62/65 [00:01<00:00, 43.75it/s]Fetching 65 files: 100%|██████████| 65/65 [00:05<00:00, 12.29it/s]
+Fetching 65 files:   0%|          | 0/65 [00:00<?, ?it/s]Fetching 65 files:   2%|▏         | 1/65 [00:00<00:08,  7.39it/s]Fetching 65 files:   6%|▌         | 4/65 [00:00<00:03, 18.53it/s]Fetching 65 files:  14%|█▍        | 9/65 [00:00<00:02, 26.82it/s]Fetching 65 files:  25%|██▍       | 16/65 [00:00<00:01, 33.44it/s]Fetching 65 files:  34%|███▍      | 22/65 [00:00<00:01, 40.53it/s]Fetching 65 files:  42%|████▏     | 27/65 [00:00<00:00, 39.90it/s]Fetching 65 files:  49%|████▉     | 32/65 [00:00<00:00, 38.79it/s]Fetching 65 files:  57%|█████▋    | 37/65 [00:01<00:00, 35.91it/s]Fetching 65 files:  71%|███████   | 46/65 [00:01<00:00, 40.83it/s]Fetching 65 files:  83%|████████▎ | 54/65 [00:01<00:00, 46.75it/s]Fetching 65 files:  92%|█████████▏| 60/65 [00:01<00:00, 48.53it/s]Fetching 65 files: 100%|██████████| 65/65 [00:01<00:00, 47.49it/s]Fetching 65 files: 100%|██████████| 65/65 [00:01<00:00, 40.15it/s]
 building ple-eng-verify ...
-build failed: install failed (exit 1); the end of /home/vscode/.cache/plebench/ple-eng-verify/build.log says why (logs in /home/vscode/.cache/plebench/ple-eng-verify)
+attempt 1: 1 task(s), 1 at a time; Harbor writes /tmp/batch1-run/attempt1/harbor.log (tail -f it to follow)
+  the evaluator failed wind-diaphragm-shear (evaluator: RuntimeError); running again
 
-real	3m3.381s
-user	0m39.261s
-sys	1m0.859s
+task                  score  status
+wind-diaphragm-shear  0.000  evaluator: RuntimeError
+
+ple-eng-verify (gemini/gemini-3.5-flash-lite): 0.000 over 1 task(s)
+warning: 1 task(s) have no measurement: wind-diaphragm-shear (evaluator: RuntimeError). They count 0 above, as on the leaderboard once its attempts are used up. What Harbor printed is in /tmp/batch1-run/attempt1/harbor.log.
+results: /tmp/batch1-run/results.json
+
+artifacts: none
+  wind-diaphragm-shear: not exported, it has no measured result in this run
+
+real	4m14.369s
+user	0m49.209s
+sys	1m2.155s
 eval exit: 1
 === build logs ===
 --- /home/vscode/.cache/plebench/ple-eng-verify/build.log
+Downloading cpython-3.12.13-linux-x86_64-gnu (download) (32.6MiB)
+ Downloaded cpython-3.12.13-linux-x86_64-gnu (download)
+Using CPython 3.12.13
 Creating virtual environment at: /opt/harness/venv
 Activate with: source /opt/harness/venv/bin/activate
 Using Python 3.12.13 environment at: /opt/harness/venv
-Resolved 15 packages in 286ms
+Resolved 15 packages in 323ms
 Downloading pydantic-core (2.2MiB)
 Downloading openai (2.1MiB)
  Downloaded pydantic-core
  Downloaded openai
 Prepared 15 packages in 766ms
-Installed 15 packages in 2.71s
+Installed 15 packages in 2.66s
  + annotated-types==0.8.0
  + anyio==4.16.0
  + h11==0.16.0
@@ -39,10 +53,7 @@ Installed 15 packages in 2.71s
  + typing-inspection==0.4.5
  + websockets==15.0.1
 --- packing /opt/harness
-tar: opt/harness/node/include/node/openssl/archs: file changed as we read it
-tar: opt/harness/node/include/node/openssl: file changed as we read it
-tar: opt/harness/node/lib/node_modules/npm/node_modules/@npmcli: file changed as we read it
-tar: opt/harness: file changed as we read it
+--- bundle 115 MiB, built in 29 s
 === docker run probe ===
 LICENSE
 README.md
@@ -56,8 +67,38 @@ submission.yaml
 taskbridge.py
 tests
 === results.json ===
-no results.json
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/sdb1       118G  5.0G  107G   5% /tmp
-/dev/loop4       32G  2.6G   28G   9% /workspaces
+{
+  "submission": "ple-eng-verify",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "score": 0.0,
+  "complete": false,
+  "unmeasured": [
+    "wind-diaphragm-shear"
+  ],
+  "judge_model": "gemini-3.5-flash-lite",
+  "date": "2026-12-23T08:20:59Z",
+  "submission_dir": "/workspaces/ple-engineering-harness",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "wind-diaphragm-shear",
+      "score": 0.0,
+      "reward": null,
+      "measured": false,
+      "status": "evaluator: RuntimeError",
+      "kind": "evaluator",
+      "seconds": null,
+      "trial": "attempt1/jobs/dev/wind-diaphragm-shear__6PoNnbf",
+      "tokens": null,
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb1       118G  5.5G  107G   5% /tmp
+/dev/loop4       32G  2.8G   28G  10% /workspaces
 batch1 exit: 0

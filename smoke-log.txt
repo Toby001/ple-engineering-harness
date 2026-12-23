@@ -1,12 +1,12 @@
-job run: 2026-12-23T08:11:09Z host=codespaces-1cbf3a user=vscode
+job run: 2026-12-23T08:16:35Z host=codespaces-7ecd2f user=vscode
 === specs ===
 4
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.4Gi       180Mi        60Mi        14Gi        14Gi
+Mem:            15Gi       1.3Gi       228Mi        58Mi        14Gi        14Gi
 Swap:             0B          0B          0B
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/loop4       32G   21G  9.5G  69% /workspaces
-/dev/sdb1       118G  2.9G  109G   3% /tmp
+/dev/loop4       32G   20G   11G  67% /workspaces
+/dev/sdb1       118G  2.7G  109G   3% /tmp
 === docker daemon ===
 client 29.10.2 server 29.10.2
 === bind mount write from container ===
@@ -23,31 +23,31 @@ bind-ok
 MemTotal:       16377400 kB
 === kit clone + harbor ===
 Cloning into '/tmp/ple-kit'...
-Resolved 93 packages in 922ms
-Downloading tiktoken (1.1MiB)
+Resolved 93 packages in 795ms
 Downloading harbor (1.7MiB)
 Downloading openai (2.7MiB)
-Downloading hf-xet (4.2MiB)
-Downloading cryptography (4.7MiB)
-Downloading aiohttp (1.8MiB)
-Downloading botocore (16.9MiB)
-Downloading litellm (47.1MiB)
 Downloading pydantic-core (2.2MiB)
+Downloading botocore (16.9MiB)
 Downloading tokenizers (3.2MiB)
+Downloading hf-xet (4.2MiB)
 Downloading pygments (1.2MiB)
+Downloading cryptography (4.7MiB)
+Downloading tiktoken (1.1MiB)
+Downloading aiohttp (1.8MiB)
+Downloading litellm (47.1MiB)
  Downloaded tiktoken
  Downloaded pygments
- Downloaded harbor
  Downloaded aiohttp
+ Downloaded harbor
  Downloaded pydantic-core
  Downloaded tokenizers
  Downloaded hf-xet
- Downloaded openai
  Downloaded cryptography
+ Downloaded openai
  Downloaded botocore
  Downloaded litellm
-Prepared 93 packages in 1.59s
-Installed 93 packages in 326ms
+Prepared 93 packages in 1.86s
+Installed 93 packages in 370ms
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
  + aiosignal==1.4.0
@@ -154,7 +154,7 @@ ok: ple-eng-verify, gemini/gemini-3.5-flash-lite; egress generativelanguage.goog
 note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md); a local run reads GEMINI_API_KEY from the environment or --env-file
 === disk audit ===
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/sdb1       118G  3.1G  109G   3% /tmp
+/dev/sdb1       118G  2.8G  109G   3% /tmp
 16K	/opt
 380K	/workspaces/ple-engineering-harness
 90M	/usr/local/lib
