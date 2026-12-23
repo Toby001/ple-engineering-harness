@@ -48,7 +48,7 @@ echo "=== network probe ==="
 cat /etc/resolv.conf; env | grep -i proxy | sed 's/=.*/=set/'
 docker run --rm alpine sh -c 'cat /etc/resolv.conf; nslookup deb.debian.org; ping -c1 -W2 8.8.8.8' || true
 docker run --rm --network host alpine sh -c 'cat /etc/resolv.conf; nslookup deb.debian.org' || true
-docker run --rm python:3.12-slim sh -c 'cat /etc/resolv.conf; python3 -c "import socket; print(socket.gethostbyname(\"deb.debian.org\"))"; apt-get update' 2>&1 | tail -15 || true
+docker run --rm python:3.12-slim sh -c 'ls -l /etc/resolv.conf; python3 -c "import socket; print(socket.gethostbyname(\"deb.debian.org\"))"; apt-get -o Acquire::Sandbox::User=root update' 2>&1 | tail -15 || true
 iptables -L -n 2>/dev/null | head -20; sudo iptables -t nat -L -n 2>/dev/null | head -20
 echo "=== docker run probe ==="
 docker run --rm --cpus 4 --memory 17179869184 --pids-limit 4096 --ulimit fsize=8589934592 -v "$ENTRY:/mnt/src:ro,z" alpine ls /mnt/src || true
