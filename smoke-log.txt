@@ -1,12 +1,12 @@
-job run: 2026-12-23T08:36:28Z host=codespaces-8ed834 user=vscode
+job run: 2026-12-23T08:45:52Z host=codespaces-1c93bc user=vscode
 === specs ===
 4
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.3Gi       205Mi        58Mi        14Gi        14Gi
+Mem:            15Gi       1.3Gi       235Mi        58Mi        14Gi        14Gi
 Swap:             0B          0B          0B
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/loop4       32G   21G  9.0G  70% /workspaces
-/dev/sdb1       118G  2.6G  109G   3% /tmp
+/dev/loop4       32G   21G  9.4G  69% /workspaces
+/dev/sda1       118G  2.8G  109G   3% /tmp
 === docker daemon ===
 client 29.10.2 server 29.10.2
 === bind mount write from container ===
@@ -20,34 +20,34 @@ Status: Downloaded newer image for alpine:latest
 bind-ok
 === container resources ===
 4
-MemTotal:       16377400 kB
+MemTotal:       16377396 kB
 === kit clone + harbor ===
 Cloning into '/tmp/ple-kit'...
-Resolved 93 packages in 828ms
-Downloading harbor (1.7MiB)
-Downloading tiktoken (1.1MiB)
-Downloading hf-xet (4.2MiB)
-Downloading pygments (1.2MiB)
+Resolved 93 packages in 839ms
 Downloading cryptography (4.7MiB)
-Downloading tokenizers (3.2MiB)
+Downloading hf-xet (4.2MiB)
+Downloading openai (2.7MiB)
 Downloading botocore (16.9MiB)
-Downloading litellm (47.1MiB)
 Downloading aiohttp (1.8MiB)
 Downloading pydantic-core (2.2MiB)
-Downloading openai (2.7MiB)
+Downloading harbor (1.7MiB)
+Downloading pygments (1.2MiB)
+Downloading tiktoken (1.1MiB)
+Downloading tokenizers (3.2MiB)
+Downloading litellm (47.1MiB)
  Downloaded tiktoken
  Downloaded pygments
- Downloaded harbor
- Downloaded aiohttp
  Downloaded pydantic-core
+ Downloaded aiohttp
  Downloaded tokenizers
  Downloaded hf-xet
- Downloaded cryptography
  Downloaded openai
+ Downloaded harbor
+ Downloaded cryptography
  Downloaded botocore
  Downloaded litellm
-Prepared 93 packages in 1.37s
-Installed 93 packages in 309ms
+Prepared 93 packages in 1.90s
+Installed 93 packages in 299ms
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
  + aiosignal==1.4.0
@@ -149,12 +149,12 @@ Creating virtual environment at: .venv
 warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
          If the cache and target directories are on different filesystems, hardlinking may not be supported.
          If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
-Installed 17 packages in 64ms
+Installed 17 packages in 58ms
 ok: ple-eng-verify, gemini/gemini-3.5-flash-lite; egress generativelanguage.googleapis.com:443
 note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md); a local run reads GEMINI_API_KEY from the environment or --env-file
 === disk audit ===
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/sdb1       118G  2.7G  109G   3% /tmp
+/dev/sda1       118G  2.9G  109G   3% /tmp
 16K	/opt
 420K	/workspaces/ple-engineering-harness
 90M	/usr/local/lib
