@@ -27,7 +27,7 @@ if grep -q '"measured": false' /tmp/batch1-run/results.json 2>/dev/null; then
   for d in /tmp/batch1-run/tasks/*/environment; do
     [ -f "$d/Dockerfile" ] || continue
     echo "--- $d"
-    docker build --network host -t ple-task-prebuild "$d" 2>&1 | tail -5
+    DOCKER_BUILDKIT=0 docker build --network host -t ple-task-prebuild "$d" 2>&1 | tail -5
   done
   echo "=== rerun after prebuild ==="
   time uv run python eval/run.py "$ENTRY" --env-file /tmp/local.env \
