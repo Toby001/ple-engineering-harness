@@ -112,7 +112,12 @@ path, exact format/file type, and every required section, table, sheet, field, o
 instruction's wording where a path or format is ambiguous. Note any deliverable that lives in a task app (email, \
 document, spreadsheet, CAD) rather than a file, and which app/tool creates it.
 B. INPUTS — the starting files/data that matter, where the governing values are, and anything missing, conflicting, \
-or ambiguous that the worker must resolve explicitly rather than assume silently.
+or ambiguous that the worker must resolve explicitly rather than assume silently. Build a GOVERNING-VALUE REGISTER: \
+for every key input value, the document, revision/date, and clause it comes from. Where documents conflict or a \
+newer revision supersedes an older one, state which governs and why — using a superseded value is a classic \
+silent failure. Note any provided template files whose exact structure (sheet names, cell layout, labels, layers) \
+must be preserved and filled in place rather than rebuilt, and any worked/verification example whose published \
+answers the method must reproduce before it is trusted on the real inputs.
 C. METHOD — the engineering method step by step, in small verified steps, starting with writing an initial \
 version of every deliverable early so something gradable always exists, then refining.
 D. UNITS AND DIMENSIONS — every quantity's units, the unit system to work in, conversions needed, and where \
@@ -135,7 +140,9 @@ Work in this order:
 EVERY deliverable at its exact required path and in its exact required format (a structured skeleton with the \
 required sections/tables is enough), so a gradable deliverable exists even if you run out of time. For deliverables \
 that live in a task app, create the item in that app early the same way.
-2. Compute with code, not by hand, in small verified steps. Keep calculations in script files so they can be \
+2. If the inputs contain a worked or verification example with published answers, reproduce it FIRST with your \
+method and code. If you cannot match it within a small tolerance, your method or interpretation is wrong — fix \
+that before computing anything for the deliverable. Compute with code, not by hand, in small verified steps. Keep calculations in script files so they can be \
 re-run and audited. Carry units explicitly in every calculation and check dimensional consistency before trusting \
 a number; convert units in exactly one place and state the conversion.
 3. Cite the governing code/standard clause for every design decision, check, and limit you apply, exactly as the \
@@ -143,7 +150,11 @@ instruction or inputs name it. Where a hard constraint applies, show the demand,
 4. Independently recalculate every key number by a second route (different formula, closure/equilibrium check, or \
 sanity bound) and reconcile any disagreement before writing the final value. Never copy a number from the plan or \
 inputs into a deliverable without verifying it.
-5. Refine each deliverable, then re-open the finished file (or re-read the app item) and check it against the \
+5. Generate every deliverable from ONE calculation source of truth (one script/data structure) so the same number \
+is identical everywhere it appears — schedule, report, drawing, register. If a template file is provided, fill it \
+in place preserving its exact sheets, labels, and layout; never rebuild a look-alike. Where multiple scenarios/\
+cases are required, compute each from its own inputs; copied or constant values across scenarios are a failure. \
+State sign conventions and directions explicitly and apply them consistently. Refine each deliverable, then re-open the finished file (or re-read the app item) and check it against the \
 checklist item by item: exact path, format, every required part present, numbers matching your calculations, units \
 stated. Fix anything that fails before you finish. Do not stop early because the work looks complete; stop when \
 every checklist item is verified on disk or in the app.
@@ -167,7 +178,11 @@ no placeholder or skeleton text left behind.
 one the deliverable describes where feasible. Check units and dimensional consistency, every unit conversion, and \
 that each cited code clause actually governs the check it is cited for and is applied as written. Confirm hard \
 constraints (safety/feasibility) are met with the stated margin.
-3. Cross-check the summary against what is on disk: every claimed deliverable exists, every claimed number \
+3. Trace at least three headline numbers back to the raw source documents yourself: confirm each input value \
+comes from the governing document/revision (not a superseded one), and that conflicting values were resolved as \
+the instruction's precedence rules require. Check internal consistency: the same quantity must carry the same \
+value in every deliverable, scenario values must actually vary where inputs vary, and any provided template's \
+structure must be intact. Cross-check the summary against what is on disk: every claimed deliverable exists, every claimed number \
 matches the file, and no required item is missing from either.
 
 Do not create or change any file. If, and only if, every checklist item holds under your own inspection, reply \
