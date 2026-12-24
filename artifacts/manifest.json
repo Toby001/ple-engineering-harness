@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-24T05:27:32Z",
+  "harness": {
+    "name": "ple-eng-verify",
+    "model_api": "gemini/gemini-3.5-flash-lite",
+    "tree": "a2360fc9ebb643b69c8b469e815f1ce0cce55503b913db0133e18a2dfa8fae6b",
+    "files": {
+      ".devcontainer/devcontainer.json": "100644 01a772da7344314c51a31c07ddfaf112809b469b",
+      ".github/workflows/batch1.yml": "100644 f14032c91723bb754d491e836d5e22741e8b0d68",
+      ".gitignore": "100644 5918d5f24c2231f051c39d7daba912e981d4453b",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "README.md": "100644 c7c937724297e25bfc69d3e79aeb8888ade25b39",
+      "batch1-log.txt": "100644 a7a0ac7027acdb5d941000cb5dbfa75c05e212ef",
+      "harness.py": "100644 05895a7cf4d33d82fbf4d78db10100648ab1e9cf",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "scripts/batch1.sh": "100644 2b61e8c69ee13b83eb9a4f97959273b5eb8cca88",
+      "scripts/codespace-job.sh": "100644 af3be092039b33dff51ce68b9a48c1e71637e55c",
+      "scripts/codespaces-smoke.sh": "100644 814d75f3c605a491d38e0bfc55312a4f4b535845",
+      "serve.py": "100644 bacd5d4dc3259d000b8448870710c0262fa01e88",
+      "smoke-log.txt": "100644 6b0d5a9a0458d375e350962c676020246639d3dd",
+      "submission.yaml": "100644 2fe09072b759b34a72f0ebc852b89561d2328008",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
+      "tests/mock_smoke.py": "100644 20a7a6e28972211a41c4f396e384b33e48a242af"
+    },
+    "commit": "572a82efed1506c72f25e3e5392a9b3171bde00d",
+    "dirty": true
+  },
+  "tasks": {
+    "wind-diaphragm-shear": {
+      "run": "batch1-run",
+      "trial": "wind-diaphragm-shear__f2zxej4",
+      "ended": "ok",
+      "reward": 0.047619,
+      "tree": "a2360fc9ebb643b69c8b469e815f1ce0cce55503b913db0133e18a2dfa8fae6b",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "80a51acea231c3f2b735f846b5677a1afc26e705"
+      },
+      "final_message": "2f3ca71baa4831ec58a0b019ab1559ccf800744b",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
