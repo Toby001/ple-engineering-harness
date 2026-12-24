@@ -1,0 +1,190 @@
+batch2a start: 2026-12-24T07:57:48Z tasks=seismic-diaphragm-shear,roof-deck-design,frame-extension-method,mv-conveyance-study,division-26-specifications,heat-rejection-life-cycle-cost
+secret present: GEMINI_API_KEY
+secret present: HF_TOKEN
+Cloning into '/tmp/ple-kit'...
+Using CPython 3.14.4 interpreter at: /usr/bin/python3
+Creating virtual environment at: .venv
+Installed 17 packages in 9ms
+note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
+downloading 6 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 491 files:   0%|          | 0/491 [00:00<?, ?it/s]Fetching 491 files:   1%|          | 4/491 [00:00<00:16, 29.43it/s]Fetching 491 files:   2%|▏         | 10/491 [00:00<00:19, 24.93it/s]Fetching 491 files:   5%|▍         | 23/491 [00:00<00:08, 53.16it/s]Fetching 491 files:   7%|▋         | 33/491 [00:00<00:07, 60.51it/s]Fetching 491 files:   8%|▊         | 40/491 [00:00<00:07, 58.50it/s]Fetching 491 files:  10%|▉         | 47/491 [00:00<00:07, 60.11it/s]Fetching 491 files:  12%|█▏        | 61/491 [00:00<00:05, 77.95it/s]Fetching 491 files:  15%|█▌        | 74/491 [00:01<00:04, 90.07it/s]Fetching 491 files:  18%|█▊        | 88/491 [00:01<00:03, 101.10it/s]Fetching 491 files:  21%|██        | 102/491 [00:01<00:03, 109.08it/s]Fetching 491 files:  23%|██▎       | 115/491 [00:01<00:03, 113.28it/s]Fetching 491 files:  26%|██▋       | 129/491 [00:01<00:03, 120.63it/s]Fetching 491 files:  29%|██▉       | 142/491 [00:01<00:02, 120.72it/s]Fetching 491 files:  32%|███▏      | 155/491 [00:01<00:02, 119.21it/s]Fetching 491 files:  34%|███▍      | 168/491 [00:01<00:02, 113.21it/s]Fetching 491 files:  37%|███▋      | 180/491 [00:02<00:02, 107.54it/s]Fetching 491 files:  39%|███▉      | 191/491 [00:02<00:02, 107.07it/s]Fetching 491 files:  42%|████▏     | 205/491 [00:02<00:02, 115.02it/s]Fetching 491 files:  44%|████▍     | 217/491 [00:02<00:03, 80.60it/s] Fetching 491 files:  46%|████▌     | 227/491 [00:02<00:03, 82.01it/s]Fetching 491 files:  48%|████▊     | 237/491 [00:02<00:03, 80.00it/s]Fetching 491 files:  50%|█████     | 246/491 [00:02<00:03, 73.34it/s]Fetching 491 files:  53%|█████▎    | 258/491 [00:02<00:02, 82.51it/s]Fetching 491 files:  54%|█████▍    | 267/491 [00:03<00:02, 81.47it/s]Fetching 491 files:  57%|█████▋    | 279/491 [00:03<00:02, 90.81it/s]Fetching 491 files:  59%|█████▉    | 289/491 [00:03<00:02, 80.75it/s]Fetching 491 files:  61%|██████    | 298/491 [00:03<00:02, 71.10it/s]Fetching 491 files:  62%|██████▏   | 306/491 [00:03<00:02, 62.22it/s]Fetching 491 files:  65%|██████▌   | 320/491 [00:03<00:02, 76.86it/s]Fetching 491 files:  68%|██████▊   | 335/491 [00:03<00:01, 91.96it/s]Fetching 491 files:  71%|███████▏  | 351/491 [00:04<00:01, 107.94it/s]Fetching 491 files:  74%|███████▍  | 363/491 [00:04<00:01, 109.64it/s]Fetching 491 files:  77%|███████▋  | 378/491 [00:04<00:01, 112.92it/s]Fetching 491 files:  79%|███████▉  | 390/491 [00:04<00:00, 112.64it/s]Fetching 491 files:  82%|████████▏ | 404/491 [00:04<00:00, 118.51it/s]Fetching 491 files:  85%|████████▌ | 418/491 [00:04<00:00, 123.30it/s]Fetching 491 files:  88%|████████▊ | 432/491 [00:04<00:00, 125.63it/s]Fetching 491 files:  91%|█████████ | 445/491 [00:04<00:00, 113.42it/s]Fetching 491 files:  93%|█████████▎| 457/491 [00:04<00:00, 105.56it/s]Fetching 491 files:  96%|█████████▌| 469/491 [00:05<00:00, 107.66it/s]Fetching 491 files:  98%|█████████▊| 483/491 [00:05<00:00, 115.06it/s]Fetching 491 files: 100%|██████████| 491/491 [00:05<00:00, 93.91it/s] 
+building ple-eng-verify ...
+attempt 1: 6 task(s), 1 at a time; Harbor writes /tmp/batch2a-run/attempt1/harbor.log (tail -f it to follow)
+
+task                            score  status
+seismic-diaphragm-shear         0.059  ok (678 s)
+roof-deck-design                0.090  ok (432 s)
+frame-extension-method          0.230  ok (400 s)
+mv-conveyance-study             0.074  ok (999 s)
+division-26-specifications      0.000  ok (751 s)
+heat-rejection-life-cycle-cost  0.079  ok (1121 s)
+
+ple-eng-verify (gemini/gemini-3.5-flash-lite): 0.089 over 6 task(s)
+results: /tmp/batch2a-run/results.json
+
+artifacts: 6 task(s) in /tmp/batch2a-run/artifacts
+  /home/runner/work/ple-engineering-harness/ple-engineering-harness/artifacts: replaced division-26-specifications, frame-extension-method, heat-rejection-life-cycle-cost, mv-conveyance-study, roof-deck-design, seismic-diaphragm-shear
+  note: the harness had uncommitted changes when the run started; commit exactly those files, or the server sees a different harness than the one that made these artifacts
+artifacts/: 7 of 29 dev tasks usable, 22 missing
+  warning  22 of 29 dev tasks have no folder and count 0: data-hall-mep-routing, fire-test-validation-memo, data-hall-mep-routing-offset, eor-review-corrections, foundation-strategy and 17 more
+  warning  the harness changed after these artifacts were made (changed since the run: batch2a-log.txt): the reproduction run checks whether this harness gets similar scores
+  missing  data-hall-mep-routing
+  missing  fire-test-validation-memo
+  missing  data-hall-mep-routing-offset
+  missing  eor-review-corrections
+  missing  foundation-strategy
+  missing  landscape-sheet-revision
+  missing  data-center-site-model
+  missing  engineers-estimate-check
+  missing  footing-settlement-verification
+  missing  solar-supplemental-review
+  missing  solar-witness-test-package
+  ok       frame-extension-method  (1 file(s), 0.2 MiB)
+  missing  fire-solve-convergence
+  missing  les-mesh-resolution
+  ok       mv-conveyance-study  (1 file(s), 0.4 MiB)
+  missing  data-hall-device-takeoff
+  ok       division-26-specifications  (1 file(s), 0.5 MiB)
+  ok       heat-rejection-life-cycle-cost  (1 file(s), 0.4 MiB)
+  missing  cooling-water-flush-plan
+  ok       wind-diaphragm-shear  (1 file(s), 0.2 MiB)
+  ok       seismic-diaphragm-shear  (1 file(s), 0.3 MiB)
+  ok       roof-deck-design  (1 file(s), 0.3 MiB)
+  missing  fill-compaction-acceptance
+  missing  shoring-design-verification
+  missing  emergency-spillway-check
+  missing  pre-application-capacity-response
+  missing  permission-to-operate-memo
+  missing  backfeed-energization-reply
+  missing  lv-cable-sizing
+commit them with the harness: git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness add -A && git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness commit -m 'dev artifacts'
+
+real	84m5.554s
+user	2m7.092s
+sys	1m22.799s
+eval exit: 0
+=== results.json ===
+{
+  "submission": "ple-eng-verify",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "score": 0.088616,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "gemini-3.5-flash-lite",
+  "date": "2026-12-24T09:21:55Z",
+  "submission_dir": "/home/runner/work/ple-engineering-harness/ple-engineering-harness",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "seismic-diaphragm-shear",
+      "score": 0.058824,
+      "reward": 0.058824,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 678,
+      "trial": "attempt1/jobs/dev/seismic-diaphragm-shear__zZLsftQ",
+      "tokens": {
+        "input": 2428137,
+        "cache": 2126147,
+        "output": 42378
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "roof-deck-design",
+      "score": 0.090476,
+      "reward": 0.090476,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 432,
+      "trial": "attempt1/jobs/dev/roof-deck-design__Du2uZfu",
+      "tokens": {
+        "input": 1540446,
+        "cache": 1302339,
+        "output": 20928
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "frame-extension-method",
+      "score": 0.2297,
+      "reward": 0.2297,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 400,
+      "trial": "attempt1/jobs/dev/frame-extension-method__DbvEo3q",
+      "tokens": {
+        "input": 1523898,
+        "cache": 1269967,
+        "output": 23132
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "mv-conveyance-study",
+      "score": 0.074127,
+      "reward": 0.074127,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 999,
+      "trial": "attempt1/jobs/dev/mv-conveyance-study__vFtoHV3",
+      "tokens": {
+        "input": 4018721,
+        "cache": 3299711,
+        "output": 53159
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "division-26-specifications",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 751,
+      "trial": "attempt1/jobs/dev/division-26-specifications__JqmYiQ4",
+      "tokens": {
+        "input": 2777660,
+        "cache": 2097721,
+        "output": 41083
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "heat-rejection-life-cycle-cost",
+      "score": 0.078571,
+      "reward": 0.078571,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1121,
+      "trial": "attempt1/jobs/dev/heat-rejection-life-cycle-cost__synfE2p",
+      "tokens": {
+        "input": 3112690,
+        "cache": 2696895,
+        "output": 37475
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}/dev/root       145G   65G   80G  45% /
