@@ -11,6 +11,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: codespaces-smoke
+          fetch-depth: 0
       - name: Runner info
         run: |
           nproc; free -h; df -h /; docker version; docker info --format '{{.NCPU}} {{.MemTotal}}'
