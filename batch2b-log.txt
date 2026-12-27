@@ -1,20 +1,174 @@
-batch2b start: 2026-12-27T07:56:12Z tasks=data-hall-mep-routing,data-hall-mep-routing-offset,data-center-site-model,data-hall-device-takeoff,cooling-water-flush-plan
+batch2b start: 2026-12-27T08:02:18Z tasks=data-hall-mep-routing,data-hall-mep-routing-offset,data-center-site-model,data-hall-device-takeoff,cooling-water-flush-plan
 secret present: GEMINI_API_KEY
 secret present: HF_TOKEN
 Cloning into '/tmp/ple-kit'...
 Using CPython 3.14.4 interpreter at: /usr/bin/python3
 Creating virtual environment at: .venv
-Installed 17 packages in 19ms
+Installed 17 packages in 40ms
 note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
 downloading 5 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
-Fetching 254 files:   0%|          | 0/254 [00:00<?, ?it/s]Fetching 254 files:   0%|          | 1/254 [00:00<00:25,  9.86it/s]Fetching 254 files:   4%|▎         | 9/254 [00:00<00:04, 49.62it/s]Fetching 254 files:   7%|▋         | 19/254 [00:00<00:03, 71.51it/s]Fetching 254 files:  11%|█         | 27/254 [00:00<00:03, 74.32it/s]Fetching 254 files:  14%|█▍        | 35/254 [00:00<00:03, 70.95it/s]Fetching 254 files:  17%|█▋        | 43/254 [00:00<00:06, 33.94it/s]Fetching 254 files:  20%|██        | 51/254 [00:01<00:04, 41.68it/s]Fetching 254 files:  24%|██▎       | 60/254 [00:01<00:03, 49.24it/s]Fetching 254 files:  27%|██▋       | 69/254 [00:01<00:03, 56.73it/s]Fetching 254 files:  31%|███       | 79/254 [00:01<00:02, 64.55it/s]Fetching 254 files:  35%|███▌      | 90/254 [00:01<00:02, 71.92it/s]Fetching 254 files:  39%|███▉      | 99/254 [00:01<00:02, 74.49it/s]Fetching 254 files:  43%|████▎     | 108/254 [00:01<00:02, 67.27it/s]Fetching 254 files:  46%|████▌     | 116/254 [00:02<00:02, 56.28it/s]Fetching 254 files:  48%|████▊     | 123/254 [00:02<00:03, 36.91it/s]Fetching 254 files:  50%|█████     | 128/254 [00:02<00:03, 31.89it/s]Fetching 254 files:  52%|█████▏    | 133/254 [00:02<00:04, 29.36it/s]Fetching 254 files:  54%|█████▍    | 138/254 [00:02<00:03, 32.65it/s]Fetching 254 files:  57%|█████▋    | 145/254 [00:03<00:02, 37.72it/s]Fetching 254 files:  59%|█████▉    | 150/254 [00:03<00:03, 28.51it/s]Fetching 254 files:  61%|██████    | 155/254 [00:03<00:03, 30.77it/s]Fetching 254 files:  64%|██████▍   | 163/254 [00:03<00:02, 38.81it/s]Fetching 254 files:  67%|██████▋   | 171/254 [00:03<00:01, 47.26it/s]Fetching 254 files:  71%|███████▏  | 181/254 [00:03<00:01, 58.56it/s]Fetching 254 files:  74%|███████▍  | 188/254 [00:04<00:01, 52.15it/s]Fetching 254 files:  76%|███████▋  | 194/254 [00:04<00:01, 41.21it/s]Fetching 254 files:  81%|████████  | 205/254 [00:04<00:00, 54.37it/s]Fetching 254 files:  84%|████████▍ | 213/254 [00:04<00:00, 60.01it/s]Fetching 254 files:  87%|████████▋ | 222/254 [00:04<00:00, 55.81it/s]Fetching 254 files:  90%|█████████ | 229/254 [00:04<00:00, 48.36it/s]Fetching 254 files:  94%|█████████▎| 238/254 [00:04<00:00, 56.71it/s]Fetching 254 files:  97%|█████████▋| 247/254 [00:05<00:00, 61.50it/s]Fetching 254 files: 100%|██████████| 254/254 [00:05<00:00, 49.45it/s]
+Fetching 254 files:   0%|          | 0/254 [00:00<?, ?it/s]Fetching 254 files:   0%|          | 1/254 [00:00<00:57,  4.42it/s]Fetching 254 files:   3%|▎         | 7/254 [00:00<00:10, 22.88it/s]Fetching 254 files:   5%|▍         | 12/254 [00:00<00:07, 30.49it/s]Fetching 254 files:   6%|▋         | 16/254 [00:00<00:07, 32.80it/s]Fetching 254 files:   8%|▊         | 21/254 [00:00<00:06, 37.13it/s]Fetching 254 files:  10%|▉         | 25/254 [00:00<00:07, 32.53it/s]Fetching 254 files:  12%|█▏        | 31/254 [00:01<00:07, 31.69it/s]Fetching 254 files:  14%|█▍        | 36/254 [00:01<00:09, 22.68it/s]Fetching 254 files:  15%|█▌        | 39/254 [00:01<00:10, 20.62it/s]Fetching 254 files:  17%|█▋        | 43/254 [00:01<00:08, 23.69it/s]Fetching 254 files:  19%|█▊        | 47/254 [00:01<00:07, 26.92it/s]Fetching 254 files:  20%|██        | 51/254 [00:01<00:07, 27.05it/s]Fetching 254 files:  22%|██▏       | 56/254 [00:02<00:06, 30.31it/s]Fetching 254 files:  24%|██▍       | 62/254 [00:02<00:05, 36.59it/s]Fetching 254 files:  26%|██▋       | 67/254 [00:02<00:05, 36.06it/s]Fetching 254 files:  28%|██▊       | 72/254 [00:02<00:05, 35.45it/s]Fetching 254 files:  31%|███       | 79/254 [00:02<00:04, 42.70it/s]Fetching 254 files:  33%|███▎      | 84/254 [00:02<00:04, 40.14it/s]Fetching 254 files:  35%|███▌      | 89/254 [00:02<00:04, 39.57it/s]Fetching 254 files:  37%|███▋      | 94/254 [00:02<00:03, 40.58it/s]Fetching 254 files:  39%|███▉      | 99/254 [00:03<00:03, 41.45it/s]Fetching 254 files:  41%|████      | 104/254 [00:03<00:03, 38.06it/s]Fetching 254 files:  43%|████▎     | 108/254 [00:03<00:04, 30.71it/s]Fetching 254 files:  44%|████▍     | 112/254 [00:03<00:05, 24.25it/s]Fetching 254 files:  46%|████▌     | 116/254 [00:03<00:05, 25.81it/s]Fetching 254 files:  47%|████▋     | 119/254 [00:04<00:05, 22.90it/s]Fetching 254 files:  48%|████▊     | 122/254 [00:04<00:07, 18.21it/s]Fetching 254 files:  50%|████▉     | 126/254 [00:04<00:06, 19.67it/s]Fetching 254 files:  51%|█████     | 129/254 [00:04<00:07, 15.82it/s]Fetching 254 files:  52%|█████▏    | 131/254 [00:04<00:07, 15.45it/s]Fetching 254 files:  54%|█████▎    | 136/254 [00:05<00:05, 20.42it/s]Fetching 254 files:  55%|█████▍    | 139/254 [00:05<00:05, 21.57it/s]Fetching 254 files:  56%|█████▋    | 143/254 [00:05<00:04, 23.37it/s]Fetching 254 files:  58%|█████▊    | 147/254 [00:05<00:04, 25.72it/s]Fetching 254 files:  59%|█████▉    | 150/254 [00:05<00:05, 19.44it/s]Fetching 254 files:  60%|██████    | 153/254 [00:05<00:04, 20.63it/s]Fetching 254 files:  62%|██████▏   | 157/254 [00:05<00:04, 22.92it/s]Fetching 254 files:  63%|██████▎   | 161/254 [00:06<00:03, 26.37it/s]Fetching 254 files:  65%|██████▍   | 165/254 [00:06<00:03, 29.46it/s]Fetching 254 files:  67%|██████▋   | 170/254 [00:06<00:02, 32.87it/s]Fetching 254 files:  69%|██████▉   | 175/254 [00:06<00:02, 36.10it/s]Fetching 254 files:  71%|███████   | 180/254 [00:06<00:01, 38.31it/s]Fetching 254 files:  73%|███████▎  | 186/254 [00:06<00:01, 41.02it/s]Fetching 254 files:  75%|███████▌  | 191/254 [00:07<00:02, 22.73it/s]Fetching 254 files:  78%|███████▊  | 197/254 [00:07<00:01, 28.73it/s]Fetching 254 files:  80%|███████▉  | 202/254 [00:07<00:01, 31.52it/s]Fetching 254 files:  82%|████████▏ | 208/254 [00:07<00:01, 34.36it/s]Fetching 254 files:  84%|████████▍ | 213/254 [00:07<00:01, 35.31it/s]Fetching 254 files:  86%|████████▌ | 218/254 [00:07<00:01, 35.33it/s]Fetching 254 files:  87%|████████▋ | 222/254 [00:07<00:01, 27.92it/s]Fetching 254 files:  89%|████████▉ | 226/254 [00:08<00:01, 25.36it/s]Fetching 254 files:  91%|█████████ | 231/254 [00:08<00:00, 29.93it/s]Fetching 254 files:  93%|█████████▎| 235/254 [00:08<00:00, 30.84it/s]Fetching 254 files:  96%|█████████▌| 243/254 [00:08<00:00, 34.28it/s]Fetching 254 files:  98%|█████████▊| 250/254 [00:08<00:00, 41.58it/s]Fetching 254 files: 100%|██████████| 254/254 [00:08<00:00, 28.85it/s]
 building ple-eng-verify ...
-build failed: could not copy the repository's git history for the build (git clone took longer than 300 s) (logs in /home/runner/.cache/plebench/ple-eng-verify)
+building data-hall-mep-routing's image, which its verifier starts from (up to 60 min) ...
+building data-hall-mep-routing-offset's image, which its verifier starts from (up to 60 min) ...
+building data-center-site-model's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 5 task(s), 1 at a time; Harbor writes /tmp/batch2b-run/attempt1/harbor.log (tail -f it to follow)
 
-real	5m10.829s
-user	0m4.749s
-sys	0m1.576s
-eval exit: 1
+task                          score  status
+data-hall-mep-routing         0.000  ok (450 s)
+data-hall-mep-routing-offset  0.000  ok (781 s)
+data-center-site-model        0.000  ok (1234 s)
+data-hall-device-takeoff      0.139  ok (685 s)
+cooling-water-flush-plan      0.083  ok (1244 s)
+
+ple-eng-verify (gemini/gemini-3.5-flash-lite): 0.044 over 5 task(s)
+results: /tmp/batch2b-run/results.json
+
+artifacts: 5 task(s) in /tmp/batch2b-run/artifacts
+  /home/runner/work/ple-engineering-harness/ple-engineering-harness/artifacts: replaced cooling-water-flush-plan, data-center-site-model, data-hall-device-takeoff, data-hall-mep-routing, data-hall-mep-routing-offset
+  note: the harness had uncommitted changes when the run started; commit exactly those files, or the server sees a different harness than the one that made these artifacts
+artifacts/: 12 of 29 dev tasks usable, 17 missing
+  warning  17 of 29 dev tasks have no folder and count 0: fire-test-validation-memo, eor-review-corrections, foundation-strategy, landscape-sheet-revision, engineers-estimate-check and 12 more
+  warning  the harness changed after these artifacts were made (changed since the run: batch2b-log.txt): the reproduction run checks whether this harness gets similar scores
+  ok       data-hall-mep-routing  (1 file(s), 0.1 MiB)
+  missing  fire-test-validation-memo
+  ok       data-hall-mep-routing-offset  (1 file(s), 0.2 MiB)
+  missing  eor-review-corrections
+  missing  foundation-strategy
+  missing  landscape-sheet-revision
+  ok       data-center-site-model  (1 file(s), 0.3 MiB)
+  missing  engineers-estimate-check
+  missing  footing-settlement-verification
+  missing  solar-supplemental-review
+  missing  solar-witness-test-package
+  ok       frame-extension-method  (1 file(s), 0.2 MiB)
+  missing  fire-solve-convergence
+  missing  les-mesh-resolution
+  ok       mv-conveyance-study  (1 file(s), 0.4 MiB)
+  ok       data-hall-device-takeoff  (1 file(s), 0.3 MiB)
+  ok       division-26-specifications  (1 file(s), 0.5 MiB)
+  ok       heat-rejection-life-cycle-cost  (1 file(s), 0.4 MiB)
+  ok       cooling-water-flush-plan  (1 file(s), 0.4 MiB)
+  ok       wind-diaphragm-shear  (1 file(s), 0.2 MiB)
+  ok       seismic-diaphragm-shear  (1 file(s), 0.3 MiB)
+  ok       roof-deck-design  (1 file(s), 0.3 MiB)
+  missing  fill-compaction-acceptance
+  missing  shoring-design-verification
+  missing  emergency-spillway-check
+  missing  pre-application-capacity-response
+  missing  permission-to-operate-memo
+  missing  backfeed-energization-reply
+  missing  lv-cable-sizing
+commit them with the harness: git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness add -A && git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness commit -m 'dev artifacts'
+
+real	80m24.543s
+user	0m38.109s
+sys	0m24.361s
+eval exit: 0
 === results.json ===
-no results.json
-/dev/root       145G   60G   86G  41% /
+{
+  "submission": "ple-eng-verify",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "score": 0.044493,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "gemini-3.5-flash-lite",
+  "date": "2026-12-27T09:22:45Z",
+  "submission_dir": "/home/runner/work/ple-engineering-harness/ple-engineering-harness",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "data-hall-mep-routing",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 450,
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__6YQ7ou5",
+      "tokens": {
+        "input": 1009090,
+        "cache": 784618,
+        "output": 25324
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "data-hall-mep-routing-offset",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 781,
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing-offset__JudnSgM",
+      "tokens": {
+        "input": 3034138,
+        "cache": 2666744,
+        "output": 59436
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "data-center-site-model",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1234,
+      "trial": "attempt1/jobs/dev/data-center-site-model__27TFxq5",
+      "tokens": {
+        "input": 5151332,
+        "cache": 4576605,
+        "output": 59691
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "data-hall-device-takeoff",
+      "score": 0.13913,
+      "reward": 0.13913,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 685,
+      "trial": "attempt1/jobs/dev/data-hall-device-takeoff__gr8ALoh",
+      "tokens": {
+        "input": 2880291,
+        "cache": 2536005,
+        "output": 19682
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "cooling-water-flush-plan",
+      "score": 0.083333,
+      "reward": 0.083333,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1244,
+      "trial": "attempt1/jobs/dev/cooling-water-flush-plan__hBjLuvY",
+      "tokens": {
+        "input": 3334933,
+        "cache": 2984481,
+        "output": 37138
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}/dev/root       145G   65G   81G  45% /
