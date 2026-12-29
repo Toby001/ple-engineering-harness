@@ -31,6 +31,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add batch1-log.txt artifacts 2>/dev/null || git add batch1-log.txt
           git commit -m "Actions Batch1 log $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git pull --rebase origin codespaces-smoke || true
           git push origin HEAD:codespaces-smoke
       - name: Upload run detail
         if: always()
