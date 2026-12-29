@@ -1,0 +1,46 @@
+name: batch-scheduled
+on:
+  schedule:
+    - cron: "5 8 30 12 *"
+    - cron: "5 8 31 12 *"
+    - cron: "5 8 1 1 *"
+permissions:
+  contents: write
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codespaces-smoke
+          fetch-depth: 0
+      - name: Pick batch by date
+        id: pick
+        run: |
+          case "$(date -u +%m-%d)" in
+            12-30) echo "label=batch4b" >> "$GITHUB_OUTPUT"; echo "tasks=engineers-estimate-check,footing-settlement-verification,solar-supplemental-review,solar-witness-test-package,fire-solve-convergence" >> "$GITHUB_OUTPUT";;
+            12-31) echo "label=batch4c" >> "$GITHUB_OUTPUT"; echo "tasks=les-mesh-resolution,fill-compaction-acceptance,shoring-design-verification,emergency-spillway-check,pre-application-capacity-response" >> "$GITHUB_OUTPUT";;
+            01-01) echo "label=batch4d" >> "$GITHUB_OUTPUT"; echo "tasks=permission-to-operate-memo,backfeed-energization-reply" >> "$GITHUB_OUTPUT";;
+            *) echo "label=none" >> "$GITHUB_OUTPUT"; echo "tasks=" >> "$GITHUB_OUTPUT";;
+          esac
+      - name: Install uv
+        if: steps.pick.outputs.label != 'none'
+        run: curl -LsSf https://astral.sh/uv/install.sh | sh
+      - name: Run batch
+        if: steps.pick.outputs.label != 'none'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          bash scripts/run-batch.sh "${{ steps.pick.outputs.label }}" "${{ steps.pick.outputs.tasks }}" > "${{ steps.pick.outputs.label }}-log.txt" 2>&1 || true
+          tail -80 "${{ steps.pick.outputs.label }}-log.txt"
+      - name: Commit results back
+        if: steps.pick.outputs.label != 'none'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "${{ steps.pick.outputs.label }}-log.txt" artifacts 2>/dev/null || git add "${{ steps.pick.outputs.label }}-log.txt"
+          git commit -m "Actions ${{ steps.pick.outputs.label }} log $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git push origin HEAD:codespaces-smoke
