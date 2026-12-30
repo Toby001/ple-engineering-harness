@@ -26,6 +26,8 @@ jobs:
             01-02) echo "label=batch4d" >> "$GITHUB_OUTPUT"; echo "tasks=permission-to-operate-memo,backfeed-energization-reply" >> "$GITHUB_OUTPUT";;
             *) echo "label=none" >> "$GITHUB_OUTPUT"; echo "tasks=" >> "$GITHUB_OUTPUT";;
           esac
+          L=$(grep '^label=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)
+          if [ "$L" != "none" ] && [ -f "$L-log.txt" ]; then echo "$L already ran; skipping duplicate"; echo "label=none" >> "$GITHUB_OUTPUT"; fi
       - name: Install uv
         if: steps.pick.outputs.label != 'none'
         run: curl -LsSf https://astral.sh/uv/install.sh | sh
