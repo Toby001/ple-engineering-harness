@@ -1,48 +1,40 @@
-batch4a start: 2026-12-30T15:51:20Z tasks=eor-review-corrections,foundation-strategy,lv-cable-sizing,fire-test-validation-memo,landscape-sheet-revision
+batch4a start: 2026-12-30T09:48:16Z tasks=eor-review-corrections,foundation-strategy,lv-cable-sizing,fire-test-validation-memo,landscape-sheet-revision
 secret present: GEMINI_API_KEY
 secret present: HF_TOKEN
 Cloning into '/tmp/ple-kit'...
 Using CPython 3.14.4 interpreter at: /usr/bin/python3
 Creating virtual environment at: .venv
-Installed 17 packages in 6ms
+Installed 17 packages in 222ms
 note: model_api gemini/gemini-3.5-flash-lite is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
 downloading 5 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
-Fetching 442 files:   0%|          | 0/442 [00:00<?, ?it/s]Fetching 442 files:   0%|          | 1/442 [00:00<00:51,  8.58it/s]Fetching 442 files:   2%|▏         | 7/442 [00:00<00:13, 33.19it/s]Fetching 442 files:   3%|▎         | 14/442 [00:00<00:09, 47.10it/s]Fetching 442 files:   5%|▍         | 20/442 [00:00<00:08, 50.06it/s]Fetching 442 files:   6%|▋         | 28/442 [00:00<00:07, 54.73it/s]Fetching 442 files:   8%|▊         | 36/442 [00:00<00:07, 56.67it/s]Fetching 442 files:  10%|▉         | 44/442 [00:00<00:06, 59.20it/s]Fetching 442 files:  12%|█▏        | 52/442 [00:00<00:06, 61.22it/s]Fetching 442 files:  14%|█▎        | 60/442 [00:01<00:06, 59.90it/s]Fetching 442 files:  15%|█▌        | 67/442 [00:01<00:06, 57.97it/s]Fetching 442 files:  17%|█▋        | 75/442 [00:01<00:06, 59.97it/s]Fetching 442 files:  19%|█▊        | 82/442 [00:02<00:14, 25.00it/s]Fetching 442 files:  20%|█▉        | 87/442 [00:02<00:14, 24.73it/s]Fetching 442 files:  21%|██        | 91/442 [00:02<00:13, 26.06it/s]Fetching 442 files:  22%|██▏       | 98/442 [00:02<00:10, 31.71it/s]Fetching 442 files:  24%|██▍       | 105/442 [00:02<00:09, 36.81it/s]Fetching 442 files:  26%|██▌       | 113/442 [00:02<00:07, 43.55it/s]Fetching 442 files:  27%|██▋       | 121/442 [00:02<00:06, 48.96it/s]Fetching 442 files:  29%|██▊       | 127/442 [00:02<00:06, 51.12it/s]Fetching 442 files:  30%|███       | 134/442 [00:03<00:05, 52.02it/s]Fetching 442 files:  32%|███▏      | 141/442 [00:03<00:05, 52.61it/s]Fetching 442 files:  33%|███▎      | 148/442 [00:03<00:05, 53.41it/s]Fetching 442 files:  35%|███▌      | 155/442 [00:03<00:05, 54.63it/s]Fetching 442 files:  37%|███▋      | 162/442 [00:03<00:05, 55.03it/s]Fetching 442 files:  38%|███▊      | 169/442 [00:03<00:04, 55.33it/s]Fetching 442 files:  40%|███▉      | 175/442 [00:03<00:04, 54.16it/s]Fetching 442 files:  41%|████      | 181/442 [00:03<00:04, 53.82it/s]Fetching 442 files:  42%|████▏     | 187/442 [00:04<00:05, 42.51it/s]Fetching 442 files:  43%|████▎     | 192/442 [00:04<00:08, 28.58it/s]Fetching 442 files:  44%|████▍     | 196/442 [00:04<00:09, 27.32it/s]Fetching 442 files:  45%|████▌     | 200/442 [00:04<00:08, 29.55it/s]Fetching 442 files:  47%|████▋     | 207/442 [00:04<00:06, 36.00it/s]Fetching 442 files:  48%|████▊     | 212/442 [00:05<00:06, 36.61it/s]Fetching 442 files:  49%|████▉     | 217/442 [00:05<00:06, 34.38it/s]Fetching 442 files:  50%|█████     | 221/442 [00:05<00:07, 28.33it/s]Fetching 442 files:  51%|█████     | 225/442 [00:05<00:11, 19.45it/s]Fetching 442 files:  52%|█████▏    | 228/442 [00:05<00:10, 20.95it/s]Fetching 442 files:  52%|█████▏    | 232/442 [00:06<00:08, 23.96it/s]Fetching 442 files:  54%|█████▍    | 239/442 [00:06<00:06, 32.16it/s]Fetching 442 files:  56%|█████▌    | 246/442 [00:06<00:05, 37.71it/s]Fetching 442 files:  57%|█████▋    | 253/442 [00:06<00:04, 42.26it/s]Fetching 442 files:  59%|█████▉    | 260/442 [00:06<00:03, 46.27it/s]Fetching 442 files:  60%|██████    | 267/442 [00:06<00:03, 49.15it/s]Fetching 442 files:  62%|██████▏   | 274/442 [00:06<00:03, 54.05it/s]Fetching 442 files:  64%|██████▎   | 281/442 [00:06<00:02, 55.29it/s]Fetching 442 files:  65%|██████▌   | 289/442 [00:07<00:02, 57.69it/s]Fetching 442 files:  67%|██████▋   | 297/442 [00:07<00:02, 59.90it/s]Fetching 442 files:  69%|██████▉   | 304/442 [00:07<00:02, 62.43it/s]Fetching 442 files:  70%|███████   | 311/442 [00:07<00:02, 60.78it/s]Fetching 442 files:  72%|███████▏  | 318/442 [00:07<00:02, 59.85it/s]Fetching 442 files:  74%|███████▍  | 326/442 [00:07<00:01, 60.58it/s]Fetching 442 files:  76%|███████▌  | 334/442 [00:07<00:01, 61.36it/s]Fetching 442 files:  77%|███████▋  | 342/442 [00:07<00:01, 62.93it/s]Fetching 442 files:  79%|███████▉  | 349/442 [00:07<00:01, 62.33it/s]Fetching 442 files:  81%|████████  | 356/442 [00:08<00:01, 60.02it/s]Fetching 442 files:  82%|████████▏ | 363/442 [00:08<00:01, 60.01it/s]Fetching 442 files:  84%|████████▎ | 370/442 [00:08<00:01, 58.46it/s]Fetching 442 files:  85%|████████▌ | 376/442 [00:08<00:01, 55.74it/s]Fetching 442 files:  87%|████████▋ | 384/442 [00:08<00:01, 52.75it/s]Fetching 442 files:  88%|████████▊ | 390/442 [00:08<00:01, 44.77it/s]Fetching 442 files:  89%|████████▉ | 395/442 [00:08<00:01, 42.17it/s]Fetching 442 files:  90%|█████████ | 400/442 [00:09<00:01, 41.20it/s]Fetching 442 files:  92%|█████████▏| 406/442 [00:09<00:00, 41.90it/s]Fetching 442 files:  94%|█████████▎| 414/442 [00:09<00:00, 46.67it/s]Fetching 442 files:  95%|█████████▌| 422/442 [00:09<00:00, 50.87it/s]Fetching 442 files:  97%|█████████▋| 430/442 [00:09<00:00, 54.01it/s]Fetching 442 files:  99%|█████████▉| 438/442 [00:09<00:00, 55.59it/s]Fetching 442 files: 100%|██████████| 442/442 [00:09<00:00, 45.24it/s]
+Fetching 442 files:   0%|          | 0/442 [00:00<?, ?it/s]Fetching 442 files:   0%|          | 1/442 [00:00<00:48,  9.04it/s]Fetching 442 files:   2%|▏         | 8/442 [00:00<00:10, 41.69it/s]Fetching 442 files:   4%|▎         | 16/442 [00:00<00:07, 56.64it/s]Fetching 442 files:   5%|▌         | 23/442 [00:00<00:06, 60.97it/s]Fetching 442 files:   7%|▋         | 32/442 [00:00<00:05, 69.18it/s]Fetching 442 files:   9%|▉         | 40/442 [00:00<00:05, 71.24it/s]Fetching 442 files:  11%|█         | 48/442 [00:00<00:05, 73.25it/s]Fetching 442 files:  13%|█▎        | 56/442 [00:00<00:05, 74.82it/s]Fetching 442 files:  14%|█▍        | 64/442 [00:00<00:04, 76.17it/s]Fetching 442 files:  16%|█▋        | 72/442 [00:01<00:04, 76.66it/s]Fetching 442 files:  18%|█▊        | 80/442 [00:01<00:05, 69.58it/s]Fetching 442 files:  20%|█▉        | 88/442 [00:01<00:11, 30.72it/s]Fetching 442 files:  21%|██▏       | 94/442 [00:01<00:10, 33.29it/s]Fetching 442 files:  23%|██▎       | 101/442 [00:02<00:08, 39.25it/s]Fetching 442 files:  24%|██▍       | 108/442 [00:02<00:07, 45.03it/s]Fetching 442 files:  26%|██▌       | 116/442 [00:02<00:06, 52.26it/s]Fetching 442 files:  28%|██▊       | 124/442 [00:02<00:05, 58.36it/s]Fetching 442 files:  30%|██▉       | 132/442 [00:02<00:04, 63.51it/s]Fetching 442 files:  32%|███▏      | 140/442 [00:02<00:04, 62.64it/s]Fetching 442 files:  33%|███▎      | 147/442 [00:02<00:04, 64.11it/s]Fetching 442 files:  35%|███▍      | 154/442 [00:02<00:04, 64.55it/s]Fetching 442 files:  36%|███▋      | 161/442 [00:02<00:04, 65.57it/s]Fetching 442 files:  38%|███▊      | 168/442 [00:02<00:04, 66.50it/s]Fetching 442 files:  40%|███▉      | 175/442 [00:03<00:04, 63.98it/s]Fetching 442 files:  41%|████▏     | 183/442 [00:03<00:03, 65.31it/s]Fetching 442 files:  43%|████▎     | 190/442 [00:03<00:06, 38.29it/s]Fetching 442 files:  44%|████▍     | 196/442 [00:03<00:07, 34.90it/s]Fetching 442 files:  45%|████▌     | 201/442 [00:03<00:06, 37.50it/s]Fetching 442 files:  47%|████▋     | 207/442 [00:03<00:05, 41.88it/s]Fetching 442 files:  48%|████▊     | 212/442 [00:04<00:05, 41.74it/s]Fetching 442 files:  49%|████▉     | 217/442 [00:04<00:05, 43.22it/s]Fetching 442 files:  50%|█████     | 222/442 [00:04<00:06, 32.64it/s]Fetching 442 files:  51%|█████     | 226/442 [00:04<00:09, 23.87it/s]Fetching 442 files:  52%|█████▏    | 231/442 [00:04<00:07, 28.11it/s]Fetching 442 files:  54%|█████▎    | 237/442 [00:04<00:05, 34.26it/s]Fetching 442 files:  55%|█████▍    | 243/442 [00:05<00:04, 39.85it/s]Fetching 442 files:  57%|█████▋    | 250/442 [00:05<00:04, 46.86it/s]Fetching 442 files:  58%|█████▊    | 257/442 [00:05<00:03, 51.76it/s]Fetching 442 files:  60%|█████▉    | 264/442 [00:05<00:03, 55.83it/s]Fetching 442 files:  62%|██████▏   | 272/442 [00:05<00:02, 60.88it/s]Fetching 442 files:  63%|██████▎   | 280/442 [00:05<00:02, 65.28it/s]Fetching 442 files:  65%|██████▌   | 289/442 [00:05<00:02, 69.59it/s]Fetching 442 files:  67%|██████▋   | 297/442 [00:05<00:02, 72.22it/s]Fetching 442 files:  69%|██████▉   | 305/442 [00:05<00:01, 73.07it/s]Fetching 442 files:  71%|███████   | 313/442 [00:06<00:01, 72.73it/s]Fetching 442 files:  73%|███████▎  | 321/442 [00:06<00:01, 74.28it/s]Fetching 442 files:  74%|███████▍  | 329/442 [00:06<00:01, 75.55it/s]Fetching 442 files:  76%|███████▋  | 338/442 [00:06<00:01, 75.99it/s]Fetching 442 files:  78%|███████▊  | 346/442 [00:06<00:01, 76.54it/s]Fetching 442 files:  80%|████████  | 354/442 [00:06<00:01, 77.45it/s]Fetching 442 files:  82%|████████▏ | 362/442 [00:06<00:01, 74.52it/s]Fetching 442 files:  84%|████████▍ | 371/442 [00:06<00:00, 77.35it/s]Fetching 442 files:  86%|████████▌ | 379/442 [00:06<00:00, 72.17it/s]Fetching 442 files:  88%|████████▊ | 387/442 [00:07<00:00, 62.43it/s]Fetching 442 files:  89%|████████▉ | 394/442 [00:07<00:00, 55.69it/s]Fetching 442 files:  90%|█████████ | 400/442 [00:07<00:00, 52.57it/s]Fetching 442 files:  92%|█████████▏| 408/442 [00:07<00:00, 58.79it/s]Fetching 442 files:  94%|█████████▍| 417/442 [00:07<00:00, 61.95it/s]Fetching 442 files:  96%|█████████▋| 426/442 [00:07<00:00, 68.60it/s]Fetching 442 files:  98%|█████████▊| 434/442 [00:07<00:00, 71.23it/s]Fetching 442 files: 100%|██████████| 442/442 [00:07<00:00, 55.82it/s]
 rubric and checks-judge tasks are judged by gemini-3.5-flash-lite at https://generativelanguage.googleapis.com/v1beta/openai (JUDGE_* to change)
 building ple-eng-verify ...
 building fire-test-validation-memo's image, which its verifier starts from (up to 60 min) ...
 building landscape-sheet-revision's image, which its verifier starts from (up to 60 min) ...
 attempt 1: 5 task(s), 1 at a time; Harbor writes /tmp/batch4a-run/attempt1/harbor.log (tail -f it to follow)
-  the evaluator failed foundation-strategy (not started: your harness exited before its model produced any output), lv-cable-sizing (not started: your harness exited before its model produced any output), fire-test-validation-memo (not started: your harness exited before its model produced any output), landscape-sheet-revision (not started: your harness exited before its model produced any output); running again
+  grading foundation-strategy again from the deliverables your harness left (pass 1 of 3; your harness does not run)
 
 task                       score  status
-eor-review-corrections     0.000  harness: NonZeroAgentExitCodeError (426 s)
-foundation-strategy        0.000  not started: your harness exited before its model produced any output (317 s)
-lv-cable-sizing            0.000  not started: your harness exited before its model produced any output (316 s)
-fire-test-validation-memo  0.000  not started: your harness exited before its model produced any output (315 s)
-landscape-sheet-revision   0.000  not started: your harness exited before its model produced any output (316 s)
+eor-review-corrections     0.107  ok (923 s)
+foundation-strategy        0.138  ok; graded again from its deliverables (1131 s)
+lv-cable-sizing            0.142  ok (1568 s)
+fire-test-validation-memo  1.000  ok (664 s)
+landscape-sheet-revision   1.000  ok (216 s)
 
-ple-eng-verify (gemini/gemini-3.5-flash-lite): 0.000 over 5 task(s)
-note: eor-review-corrections ended with your harness's own error; what it printed is in /tmp/batch4a-run/attempt*/jobs/dev/<task>__*/agent/ (serve.log, ple-eng-verify.txt)
-warning: 4 task(s) have no measurement: foundation-strategy (not started: your harness exited before its model produced any output), lv-cable-sizing (not started: your harness exited before its model produced any output), fire-test-validation-memo (not started: your harness exited before its model produced any output), landscape-sheet-revision (not started: your harness exited before its model produced any output). They count 0 above, as on the leaderboard once its attempts are used up. A task not started ended with your harness's error before its model produced any output: what it printed is in /tmp/batch4a-run/attempt*/jobs/dev/<task>__*/agent/ (serve.log, ple-eng-verify.txt).
+ple-eng-verify (gemini/gemini-3.5-flash-lite): 0.477 over 5 task(s)
 results: /tmp/batch4a-run/results.json
 
-artifacts: 1 task(s) in /tmp/batch4a-run/artifacts
-  foundation-strategy: not exported, it has no measured result in this run; the entry keeps its earlier folder
-  lv-cable-sizing: not exported, it has no measured result in this run; the entry keeps its earlier folder
-  fire-test-validation-memo: not exported, it has no measured result in this run; the entry keeps its earlier folder
-  landscape-sheet-revision: not exported, it has no measured result in this run; the entry keeps its earlier folder
-  /home/runner/work/ple-engineering-harness/ple-engineering-harness/artifacts: replaced eor-review-corrections
-warning: your harness left nothing to grade in 1 task(s): eor-review-corrections. What it did is in /tmp/batch4a-run/attempt*/jobs/dev/<task>__*/agent/ (serve.log, ple-eng-verify.txt). The usable artifacts eor-review-corrections had before were replaced; if they were committed, `git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness restore artifacts` brings them back.
+artifacts: 5 task(s) in /tmp/batch4a-run/artifacts
+  /home/runner/work/ple-engineering-harness/ple-engineering-harness/artifacts: replaced eor-review-corrections, fire-test-validation-memo, foundation-strategy, landscape-sheet-revision, lv-cable-sizing
   note: the harness had uncommitted changes when the run started; commit exactly those files, or the server sees a different harness than the one that made these artifacts
-artifacts/: 16 of 29 dev tasks usable, 1 empty, 12 missing
+artifacts/: 17 of 29 dev tasks usable, 12 missing
   warning  12 of 29 dev tasks have no folder and count 0: engineers-estimate-check, footing-settlement-verification, solar-supplemental-review, solar-witness-test-package, fire-solve-convergence and 7 more
   warning  the harness changed after these artifacts were made (changed since the run: batch4a-log.txt): the reproduction run checks whether this harness gets similar scores
   ok       data-hall-mep-routing  (1 file(s), 0.1 MiB)
   ok       fire-test-validation-memo  (3 file(s), 0.3 MiB)
   ok       data-hall-mep-routing-offset  (1 file(s), 0.2 MiB)
-  empty    eor-review-corrections  (0 file(s), 0.1 MiB)
-           refused: nothing to grade: no file under files/ and no final_message.md
+  ok       eor-review-corrections  (1 file(s), 0.4 MiB)
   ok       foundation-strategy  (1 file(s), 0.4 MiB)
   ok       landscape-sheet-revision  (2 file(s), 0.3 MiB)
   ok       data-center-site-model  (1 file(s), 0.3 MiB)
@@ -68,26 +60,21 @@ artifacts/: 16 of 29 dev tasks usable, 1 empty, 12 missing
   missing  permission-to-operate-memo
   missing  backfeed-energization-reply
   ok       lv-cable-sizing  (1 file(s), 0.3 MiB)
-commit them with the harness, though eor-review-corrections would count 0 on the server (see above): git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness add -A && git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness commit -m 'dev artifacts'
+commit them with the harness: git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness add -A && git -C /home/runner/work/ple-engineering-harness/ple-engineering-harness commit -m 'dev artifacts'
 
-real	36m0.441s
-user	0m31.331s
-sys	0m10.665s
-eval exit: 1
+real	83m17.574s
+user	0m33.425s
+sys	0m20.114s
+eval exit: 0
 === results.json ===
 {
   "submission": "ple-eng-verify",
   "model": "gemini/gemini-3.5-flash-lite",
-  "score": 0.0,
-  "complete": false,
-  "unmeasured": [
-    "foundation-strategy",
-    "lv-cable-sizing",
-    "fire-test-validation-memo",
-    "landscape-sheet-revision"
-  ],
+  "score": 0.477458,
+  "complete": true,
+  "unmeasured": [],
   "judge_model": "gemini-3.5-flash-lite",
-  "date": "2026-12-30T16:27:23Z",
+  "date": "2026-12-30T11:11:36Z",
   "submission_dir": "/home/runner/work/ple-engineering-harness/ple-engineering-harness",
   "model_base_url": null,
   "no_export": false,
@@ -96,17 +83,17 @@ eval exit: 1
   "tasks": [
     {
       "id": "eor-review-corrections",
-      "score": 0.0,
-      "reward": 0.0,
+      "score": 0.107451,
+      "reward": 0.107451,
       "measured": true,
-      "status": "harness: NonZeroAgentExitCodeError",
-      "kind": "harness",
-      "seconds": 426,
-      "trial": "attempt1/jobs/dev/eor-review-corrections__Z8D3nS7",
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 923,
+      "trial": "attempt1/jobs/dev/eor-review-corrections__zspTTEV",
       "tokens": {
-        "input": 145787,
-        "cache": 76820,
-        "output": 4870
+        "input": 2918537,
+        "cache": 2349964,
+        "output": 40894
       },
       "graded_by": "",
       "artifact": "",
@@ -114,59 +101,75 @@ eval exit: 1
     },
     {
       "id": "foundation-strategy",
-      "score": 0.0,
-      "reward": null,
-      "measured": false,
-      "status": "not started: your harness exited before its model produced any output",
-      "kind": "not started",
-      "seconds": 317,
-      "trial": "attempt1/jobs/dev/foundation-strategy__dmuoTN5",
-      "tokens": null,
-      "graded_by": "",
+      "score": 0.1375,
+      "reward": 0.1375,
+      "measured": true,
+      "status": "ok; graded again from its deliverables",
+      "kind": "ok",
+      "seconds": 1131,
+      "trial": "attempt1/jobs/dev/foundation-strategy__SUVEHJL",
+      "tokens": {
+        "input": 3468355,
+        "cache": 2751796,
+        "output": 39319
+      },
+      "graded_by": "attempt1-regrade1/jobs/dev/foundation-strategy__4XNZz8U",
       "artifact": "",
       "claimed": null
     },
     {
       "id": "lv-cable-sizing",
-      "score": 0.0,
-      "reward": null,
-      "measured": false,
-      "status": "not started: your harness exited before its model produced any output",
-      "kind": "not started",
-      "seconds": 316,
-      "trial": "attempt1/jobs/dev/lv-cable-sizing__UH9HmfV",
-      "tokens": null,
+      "score": 0.142338,
+      "reward": 0.142338,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1568,
+      "trial": "attempt1/jobs/dev/lv-cable-sizing__oT9BExr",
+      "tokens": {
+        "input": 4431973,
+        "cache": 3171785,
+        "output": 115434
+      },
       "graded_by": "",
       "artifact": "",
       "claimed": null
     },
     {
       "id": "fire-test-validation-memo",
-      "score": 0.0,
-      "reward": null,
-      "measured": false,
-      "status": "not started: your harness exited before its model produced any output",
-      "kind": "not started",
-      "seconds": 315,
-      "trial": "attempt1/jobs/dev/fire-test-validation-memo__2ju6Ahh",
-      "tokens": null,
+      "score": 1.0,
+      "reward": 1.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 664,
+      "trial": "attempt1/jobs/dev/fire-test-validation-memo__8hsXAp4",
+      "tokens": {
+        "input": 1332575,
+        "cache": 1105262,
+        "output": 27653
+      },
       "graded_by": "",
       "artifact": "",
       "claimed": null
     },
     {
       "id": "landscape-sheet-revision",
-      "score": 0.0,
-      "reward": null,
-      "measured": false,
-      "status": "not started: your harness exited before its model produced any output",
-      "kind": "not started",
-      "seconds": 316,
-      "trial": "attempt1/jobs/dev/landscape-sheet-revision__F3gH85R",
-      "tokens": null,
+      "score": 1.0,
+      "reward": 1.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 216,
+      "trial": "attempt1/jobs/dev/landscape-sheet-revision__aZHPai2",
+      "tokens": {
+        "input": 607798,
+        "cache": 385959,
+        "output": 16386
+      },
       "graded_by": "",
       "artifact": "",
       "claimed": null
     }
   ]
-}/dev/root       145G   66G   80G  46% /
+}/dev/root       145G   66G   79G  46% /
