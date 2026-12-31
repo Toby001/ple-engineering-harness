@@ -28,6 +28,11 @@ jobs:
           esac
           L=$(grep '^label=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)
           if [ "$L" != "none" ] && [ -f "$L-log.txt" ]; then echo "$L already ran; skipping duplicate"; echo "label=none" >> "$GITHUB_OUTPUT"; fi
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /opt/hostedtoolcache/CodeQL /usr/local/share/boost "$AGENT_TOOLSDIRECTORY" 2>/dev/null || true
+          sudo docker image prune -af >/dev/null 2>&1 || true
+          df -h /
       - name: Install uv
         if: steps.pick.outputs.label != 'none'
         run: curl -LsSf https://astral.sh/uv/install.sh | sh
