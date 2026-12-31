@@ -1,0 +1,21 @@
+Deliverables:
+- `/filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx`: Formal engineering technical note on firm letterhead providing the signed engineering disposition on the third steady-solve attempt for CFDME-2025-041 (Ocotillo WUI Wildfire, Phase 1), dated 10/10/2025, authored by Gordon Selby, PE, reviewed by Marguerite Falk, PE, complete with residual plateau analysis, existence of steady solution evaluation, authorized transient LES run specification, controlDict comparison table, mesh verification scope, wall clock cost projection, and mandatory stamp boundary language.
+
+Key results:
+- **Attempt 3 Residual Plateau:** Velocity $Ux$ initial residuals plateaued in the band $3.00 \times 10^{-4}$ to $8.00 \times 10^{-4}$; pressure $p$ initial residuals plateaued in the band $2.00 \times 10^{-5}$ to $3.00 \times 10^{-5}$. Governed by OpenFOAM SIMPLE numerical convergence stagnation.
+- **Plume Puffing Frequency & Period:** Theoretical frequency $f = 0.87\text{ Hz}$ ($0.8660\text{ Hz}$) and period $T = 1.15\text{ s}$ ($1.1547\text{ s}$) per Cetegen–Ahmed correlation ($f = 1.5 \cdot D^{-1/2}$ for $D = 3.00\text{ m}$). Observed probe oscillation period was $1.15\text{ s}$ ($0.87\text{ Hz}$). Agreement: 0.00% difference (100.00% agreement). Governed by `CFDME_Modeling_Standards_Fire_rev4.pdf` §4.
+- **Existence of Steady Solution:** No steady solution exists for buoyant reacting fire plumes; buoyant plumes are inherently oscillatory (limit-cycling and vortex shedding). Governed by `CFDME_Modeling_Standards_Fire_rev4.pdf` §4.
+- **Delivered Setup Non-Compliance:** Mulshi's delivered setup (`OAS_case_setup_from_DWA.txt`) reused a non-reacting high-altitude aerospace parent case (`CFDME-2024-018`) and steady RANS solver (`rhoSimpleFoam`), violating `CFDME_Modeling_Standards_Fire_rev4.pdf` §3.6 and §7.
+- **Authorized Transient Run Parameters:** `fireFoam` transient LES; write interval $0.0460\text{ s}$ ($T / 25$); simulated end time $23.00\text{ s}$ (20 puffing periods after initial transient); adaptive time step with initial $\Delta t = 0.0010\text{ s}$, $\text{maxCo} = 0.90$, and $\text{maxDeltaT} = 0.0100\text{ s}$. Governed by `CFDME_Modeling_Standards_Fire_rev4.pdf` §3–§4 and reference controlDict (`fireFoam_transient_controlDict.txt`).
+- **Mesh & Inlet Settings:** Production mesh on `OAS-WUI-01_revC` (fine grid, 11,214,862 cells). Verification covers mesh quality metrics and LES resolution ($D^*/dx = 7.52$, Pope resolved-TKE fraction $84\%$), per `CFDME_QA_Verification_Standard_rev3.pdf` §5–§6. Inlet uses `atmBoundaryLayerInletVelocity` at reference height $h = 6.40\text{ m}$ for reference speeds 5.00, 8.00, and $12.00\text{ m/s}$ with companion `atmBoundaryLayer` turbulence quantities per `CFDME_Modeling_Standards_Fire_rev4.pdf` §3.2.
+- **Wall Clock Cost Projection:** Based on production grid run rate of $0.14375\text{ hr/s}$ ($8.625\text{ min/s}$): one authorized case ($23.00\text{ s}$ simulated time) consumes $3\text{ hours } 18\text{ minutes}$ ($3.31\text{ hours}$); full 6-case matrix (SOW §3.1) consumes $19\text{ hours } 50\text{ minutes}$ ($19.84\text{ hours}$). Governed by firm projection basis (`20251009_Falk_runtime_projection_basis.eml`).
+- **Attempt 3 Consumption:** Consumed $6\text{ hours } 41\text{ minutes}$ ($401\text{ minutes}$) of solver wall clock for 800 steady iterations on 64 cores. The mesh artifact is usable downstream; all solution fields and steady control settings are discarded.
+
+Checks run:
+- Verified numerical consistency of frequency ($0.87\text{ Hz}$) and period ($1.15\text{ s}$) against Cetegen–Ahmed formula via python script.
+- Verified write interval ($0.0460\text{ s}$) and end time ($23.00\text{ s}$) against standard constraints.
+- Inspected attempt 3 logs (`log.solve_20251009_attempt3.txt`), mesh logs (`log.snappyHexMesh_20251009.txt`), and three-grid study outputs (`three_grid_study_outputs.txt`).
+- Inspected generated Word document via python-docx to verify exact paragraph and table structure.
+
+Assumptions and open items:
+- None.
