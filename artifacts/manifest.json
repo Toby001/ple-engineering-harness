@@ -1,11 +1,11 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-31T13:41:24Z",
+  "created": "2026-12-31T14:47:22Z",
   "harness": {
     "name": "ple-eng-verify",
     "model_api": "gemini/gemini-3.5-flash-lite",
-    "tree": "f2f1280346fee3d4951e6015c0fb3df84d4b664e83e0cd4c7ba9e79b6cebff63",
+    "tree": "2059dcd18552d8579730d6b80b804925b7f7a3ca7ce11b99fa07b70e7d5c8fb8",
     "files": {
       ".devcontainer/devcontainer.json": "100644 01a772da7344314c51a31c07ddfaf112809b469b",
       ".github/workflows/batch-scheduled.yml": "100644 d2fe4b49367f04eea7c78d7cb4160bb68ca91fa5",
@@ -23,7 +23,8 @@
       "batch4b1-log.txt": "100644 b419c465aab27f0fe155a24a4230675e5495ec3e",
       "batch4b2-log.txt": "100644 f80953604085ced4f1200fcc821214693a64f0ac",
       "batch4b3-log.txt": "100644 77f265bf46f57ac6a9ddbe508d586c42312737b0",
-      "batch4b4-log.txt": "100644 a5f7716d500919e8fcf8303007d1be2d1ea5ad10",
+      "batch4b4-log.txt": "100644 f17e7f7d242b031a51c1013677bef5ee64ac2e8f",
+      "batch4b5-log.txt": "100644 bdc0d20fa3ad37a7604c9405ece2a31eb085a97d",
       "harness.py": "100644 f5e4179c93457889a15742fd893568929274c8e8",
       "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
       "scripts/batch1.sh": "100644 2b61e8c69ee13b83eb9a4f97959273b5eb8cca88",
@@ -36,7 +37,7 @@
       "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
       "tests/mock_smoke.py": "100644 20a7a6e28972211a41c4f396e384b33e48a242af"
     },
-    "commit": "9d41ccf688a4113de377375be5155fdb7220ccfb",
+    "commit": "c35dc9814155cc56346aa3c5a3ee1182722f4bb3",
     "dirty": true
   },
   "tasks": {
@@ -315,17 +316,31 @@
       "skipped": []
     },
     "fire-solve-convergence": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "batch4b4-run",
       "trial": "fire-solve-convergence__4364UVe",
       "ended": "ok",
       "reward": 1.0,
       "tree": "f2f1280346fee3d4951e6015c0fb3df84d4b664e83e0cd4c7ba9e79b6cebff63",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx": "f64c285b4831b02f27323756ab32093ecee3510a",
         "filesystem/generate_doc.py": "f6be57f48c41ca24dc786b583b4fd6199c52f3d0"
       },
       "final_message": "2c2be0a69f3f938177323622bfa086046c7546f8",
+      "deleted": [],
+      "skipped": []
+    },
+    "solar-supplemental-review": {
+      "run": "batch4b5-run",
+      "trial": "solar-supplemental-review__TabNfTx",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "2059dcd18552d8579730d6b80b804925b7f7a3ca7ce11b99fa07b70e7d5c8fb8",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/Bramwick_Commons_Screening_Memo.docx": "07129b35af47d9ec6f5d3a5ecfa37dfc0f780227"
+      },
+      "final_message": "62a4f9f33e2f2e752d63e2e5e83f20bef8cc0397",
       "deleted": [],
       "skipped": []
     }
