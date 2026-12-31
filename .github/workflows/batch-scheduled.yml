@@ -21,9 +21,7 @@ jobs:
         run: |
           case "$(date -u +%m-%d)" in
             12-30) echo "label=batch4a" >> "$GITHUB_OUTPUT"; echo "tasks=eor-review-corrections,foundation-strategy,lv-cable-sizing,fire-test-validation-memo,landscape-sheet-revision" >> "$GITHUB_OUTPUT";;
-            12-31) echo "label=batch4b" >> "$GITHUB_OUTPUT"; echo "tasks=engineers-estimate-check,footing-settlement-verification,solar-supplemental-review,solar-witness-test-package,fire-solve-convergence" >> "$GITHUB_OUTPUT";;
-            01-01) echo "label=batch4c" >> "$GITHUB_OUTPUT"; echo "tasks=les-mesh-resolution,fill-compaction-acceptance,shoring-design-verification,emergency-spillway-check,pre-application-capacity-response" >> "$GITHUB_OUTPUT";;
-            01-02) echo "label=batch4d" >> "$GITHUB_OUTPUT"; echo "tasks=permission-to-operate-memo,backfeed-energization-reply" >> "$GITHUB_OUTPUT";;
+            12-31) echo "label=batch4b" >> "$GITHUB_OUTPUT"; echo "tasks=engineers-estimate-check,footing-settlement-verification,solar-supplemental-review,solar-witness-test-package,fire-solve-convergence" >> "$GITHUB_OUTPUT";;A-01) echo "label=none" >> "$GITHUB_OUTPUT"; echo "tasks=" >> "$GITHUB_OUTPUT";; # grouped run disabled: disk-full on grouped rubric tasks; singles dispatched manuallyA-02) echo "label=none" >> "$GITHUB_OUTPUT"; echo "tasks=" >> "$GITHUB_OUTPUT";; # grouped run disabled: disk-full on grouped rubric tasks; singles dispatched manually
             *) echo "label=none" >> "$GITHUB_OUTPUT"; echo "tasks=" >> "$GITHUB_OUTPUT";;
           esac
           L=$(grep '^label=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)
