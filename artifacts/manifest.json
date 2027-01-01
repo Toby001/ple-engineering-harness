@@ -1,11 +1,11 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-31T16:13:37Z",
+  "created": "2027-01-01T08:56:29Z",
   "harness": {
     "name": "ple-eng-verify",
     "model_api": "gemini/gemini-3.5-flash-lite",
-    "tree": "cc41b944b02500a869e75b7a446622ce735cd93cf8cdf8e55d94960b009c2c69",
+    "tree": "b183378ce571e3eb677e0bcf2f40671c8f468ad82f2d611be1618f19e85df705",
     "files": {
       ".devcontainer/devcontainer.json": "100644 01a772da7344314c51a31c07ddfaf112809b469b",
       ".github/workflows/batch-scheduled.yml": "100644 d2fe4b49367f04eea7c78d7cb4160bb68ca91fa5",
@@ -25,7 +25,8 @@
       "batch4b3-log.txt": "100644 77f265bf46f57ac6a9ddbe508d586c42312737b0",
       "batch4b4-log.txt": "100644 f17e7f7d242b031a51c1013677bef5ee64ac2e8f",
       "batch4b5-log.txt": "100644 9871c101d0ade7d1f16902102fc4b6deaa337436",
-      "batch4b6-log.txt": "100644 ca2eb6aca18d2265357725ded881d45c7c000384",
+      "batch4b6-log.txt": "100644 1aab2b7f0027d0e23c3782d8e41b1b6b0f70e818",
+      "batch4c1-log.txt": "100644 5f3d72cfe20a6c6dadb92b3bdaa66b1e1b1b9543",
       "harness.py": "100644 f5e4179c93457889a15742fd893568929274c8e8",
       "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
       "scripts/batch1.sh": "100644 2b61e8c69ee13b83eb9a4f97959273b5eb8cca88",
@@ -38,7 +39,7 @@
       "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
       "tests/mock_smoke.py": "100644 20a7a6e28972211a41c4f396e384b33e48a242af"
     },
-    "commit": "3435da7baf3622f2879380e753ce3d5a1c944a5f",
+    "commit": "7151456c070ff81dce1092bf3fd0dddf6f54d1ec",
     "dirty": true
   },
   "tasks": {
@@ -346,12 +347,12 @@
       "skipped": []
     },
     "solar-witness-test-package": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "batch4b6-run",
       "trial": "solar-witness-test-package__9qHo5Le",
       "ended": "ok",
       "reward": 0.940299,
       "tree": "cc41b944b02500a869e75b7a446622ce735cd93cf8cdf8e55d94960b009c2c69",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "app/tools/.apps_data/mysql/database_dump.sql": "3e8a7c3735030ebd419484d07f5a2f205914f53a",
         "app/tools/.apps_data/mysql/mysqld_startup.log": "177d5bc33966713a1320f4321fcc9d264a8f9963",
@@ -577,6 +578,20 @@
         "filesystem/make_doc.py": "c7c2a897973be874c8aab9b572e711a0c8982629"
       },
       "final_message": "5638112d8605bdf65836bc42add389c60c86242e",
+      "deleted": [],
+      "skipped": []
+    },
+    "les-mesh-resolution": {
+      "run": "batch4c1-run",
+      "trial": "les-mesh-resolution__dKKBEod",
+      "ended": "ok",
+      "reward": 0.317073,
+      "tree": "b183378ce571e3eb677e0bcf2f40671c8f468ad82f2d611be1618f19e85df705",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/CFDME-2025-041_resolution_note_revA.docx": "6256e43a3a2bcf517c140a2734a7a5f755717e8a"
+      },
+      "final_message": "bfcab46bca69da570aa519bbe44a502d1d7cf265",
       "deleted": [],
       "skipped": []
     }
