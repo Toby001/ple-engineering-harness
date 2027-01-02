@@ -1,0 +1,17 @@
+Deliverables:
+- `output/DSR_Ph3_Callaway_L4_Resubmittal_Memo.docx`: Formal memorandum addressed to Garrett Nokes (Vice President, Land Development, Callaway Land Partners) from Max Braddock (Project Manager, Sundial Engineering & Survey), dated October 31, 2026. The memorandum provides a comprehensive feasibility evaluation of the 11/30/2026 resubmittal for Clark County Public Works Comment L-4 (street tree revision) for Desert Sage Ranch Phase 3 (Job No. 2201-03, TM-22-500041, IP-26-100288, FM-26-100290), detailing technical sheet modifications, irrigation demand adjustments, cost estimate impacts, and critical prerequisite items.
+
+Key results:
+- Street Frontage & Tree Deficit: 4,160 linear feet of dedicated street frontage requiring 208 trees at 1 tree per 20 LF per Clark County Code Title 30 Chapter 30.64 (governing landscaping and screening standards). Against 58 trees currently shown on Sheets L-1/L-2, the net deficit is 150 trees.
+- Annual Irrigation Demand: Increasing tree count from 74 to 224 total trees (adding 150 street trees at 2,000 gal/tree/yr per SNWA guidelines) increases annual tree water consumption by 300,000 gallons/year (0.92 ac-ft/yr), raising total project annual irrigation demand from 3.28 ac-ft/yr to 4.20 ac-ft/yr across the 40,600 sf planted area.
+- Tentative Map Runway: Tentative Map TM-22-500041 was approved on March 14, 2022. Under NRS 278.360 and title confirmation from Silver Butte Title (Neil Petrosyan, 10/26/2026), the map carries a 4-year base life to March 14, 2026, plus a 2-year statutory extension out to March 14, 2028, comfortably supporting the target recordation date of December 18, 2026.
+- Nonfunctional Turf Exemption: Legal confirmation from Adrienne Vogel, Esq. (Vogel & Marsh LLP, 10/20/2026) verifies that R-2 single-family detached zoning exempts Phase 3 common-area park Parcel A / Parcel D from Nevada AB 356 (2021) nonfunctional turf prohibition and conversion mandates.
+
+Checks run:
+- Independent arithmetic recalculation of street frontage tree count (Route 1: 4,160 LF total frontage ÷ 20 LF/tree = 208 required trees; Route 2: segmented calculation of 2,560 LF Windmill [128 trees] + 1,180 LF Collector [59 trees] + 420 LF Rainbow [21 trees] = 208 trees; exact agreement with 0% tolerance).
+- Comprehensive audit of CCPW first-round review letter (Dale Yeoman, 10/09/2026) cross-referenced against `DSR_Ph3_Resubmittal_Tracker.xlsx`, `DSR_Ph3_Turf_Planting_Tabulation.xlsx`, and `DSR_Ph3_Engineers_Estimate.xlsx`.
+- Detailed inspection of all client and agency correspondence files, including `Nokes_redline_and_resubmit.eml`, `Callaway_counsel_turf_exemption.eml`, `Title_officer_map_runway.eml`, and `DSR_HOA_park_landscape_letter.pdf` (Sagebrook HOA / Ruthann Meeker, 10/17/2026).
+
+Assumptions and open items:
+- Assumed that Callaway Land Partners and Ocotillo Landscape Studio (Bea Cortland, PLA) will execute sheet redlines for L-1, L-2, and L-4 by the internal completion target of November 22, 2026.
+- Open items requiring resolution prior to resubmittal: (1) Verification of physical utility corridor clearances for 150 additional trees against dry utility composite U-1 and UDACS separation rules; (2) Formal written confirmation of successive map presentation schedule with Odette Marchetti (Clark County Comprehensive Planning); (3) Callaway policy decision regarding incorporating playground equipment into Common-Area Parcel A / Parcel D to manage homeowner expectations ahead of the Enterprise Town Advisory Board (TAB) public comment session on November 18, 2026.

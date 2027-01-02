@@ -1,0 +1,19 @@
+Deliverables:
+- `/filesystem/ALN-108_PreApplication_Response.docx` (also filed in the Program Office's correspondence folder at `/filesystem/Correspondence/ALN-108_PreApplication_Response.docx`): Formal written response to Northline Renewables LLC's pre-application request dated 07/02/2025 regarding Feeder ALN-108 (Elderpine Substation, 3 MW pure-generation project, "Elderpine Solar I"), comprising official letterhead, executive determination (capacity confirmation denied/not confirmed for 3.0 MW), detailed technical basis and active queue audit as of 07/14/2025 (identifying post-publication queue additions `PXA-2024-0231` [1.2 MW] and `PXA-2025-0044` [1.0 MW] yielding 0.8 MW net available capacity and a 2.2 MW deficit), regulatory alignment context (08/15/2025 Municipal League response and Tasking Memo), alternative options (project downsizing to 0.8 MW, alternative Elderpine feeders ALN-097 [6.1 MW] and ALN-103 [5.5 MW], pre-application dialogue meeting with Distribution Planning), Program Office case tracking record (Case ID PR-2025-ALN108-0702), follow-up log, and formal case closure.
+
+Key results: 
+- Feeder ALN-108 Published Baseline Capacity: **3.0 MW** | Governing Clause: Feeder Hosting Capacity Map (HCM-2024-Q2, published 05/15/2024), Feeder Capacity Table Row 15.
+- Post-Publication Active Queue Additions: **2.2 MW total** (`PXA-2024-0231` [Grantwyck Solar LLC, 1.2 MW, queued 09/18/2024] and `PXA-2025-0044` [Cindermere Renewables LLC, 1.0 MW, queued 02/06/2025]) | Governing Clause: Active Queue Report as of 07/14/2025 (`2025-07-14_Active_Queue_Report.xlsx`).
+- Net Available Capacity as of 07/14/2025: **0.8 MW** (3.0 MW baseline − 1.2 MW − 1.0 MW = 0.8 MW) | Governing Clause: Program Office Queue-Netting Rules and APUC Electric Tariff Vol. III §12.3 (Queue Precedence).
+- Northline Requested Capacity: **3.0 MW** ("Elderpine Solar I", pure generation) | Governing Clause: Pre-Application Request Letter dated 07/02/2025 (`2025-07-02_PreApp_Request_ALN-108.pdf`).
+- Determination / Call Made: **Capacity Confirmation Denied / Not Confirmed for 3.0 MW** (2.2 MW deficit against available headroom) | Governing Clause: APUC Electric Tariff Vol. III §12 & DIS-01 Rev 4.
+- Alternative Feeder Available Capacities: **Feeder ALN-097 (6.1 MW)** and **Feeder ALN-103 (5.5 MW)** (Elderpine Substation, Pure Generation) | Governing Clause: Hosting Capacity Map HCM-2024-Q2.
+- Regulatory Response Deadlines: **08/15/2025** (Municipal League response) and **09/10/2025** (APUC briefing) | Governing Clause: Regulatory Affairs Tasking Memorandum (07/01/2025) & Directive DIR-2025-0627.
+
+Checks run: 
+- Active Queue Audit: Inspected `2025-07-14_Active_Queue_Report.xlsx` for Feeder ALN-108 and verified exactly two post-publication queue entries (`PXA-2024-0231` [1.2 MW] and `PXA-2025-0044` [1.0 MW]), outcome verified.
+- Arithmetic Calculation Check: Independently recalculated net available capacity (3.0 MW baseline − 1.2 MW − 1.0 MW = 0.8 MW) and deficit (3.0 MW requested − 0.8 MW available = 2.2 MW deficit), outcome verified.
+- Planning Study Cross-Check: Reconciled interim planning study `PLN-ALN-108-2024-10` (which established 1.8 MW as of October 2024 after accounting for the 1.2 MW Grantwyck project) against the subsequent 1.0 MW Cindermere project queued on 02/06/2025, confirming the updated 0.8 MW figure as of 07/14/2025, outcome verified.
+- File Inspection: Inspected generated Word document `/filesystem/ALN-108_PreApplication_Response.docx` and its copy in `/filesystem/Correspondence/ALN-108_PreApplication_Response.docx` via python-docx, confirming correct paragraph count, table formatting, and data integrity, outcome verified.
+
+Assumptions and open items: none

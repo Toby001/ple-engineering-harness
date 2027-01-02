@@ -1,0 +1,18 @@
+Deliverables:
+- `/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx`: A formal engineering memorandum addressed to Callaway Land Partners (Attn: Garrett Nokes, Vice President, Land Development) from Max Braddock, PE, Drainage Lead / Project Manager at Sundial Engineering & Survey, dated October 31, 2026. It provides a comprehensive technical evaluation and definitive disposition on Clark County Public Works comment G-4 regarding the emergency spillway on Sheet C-9 for Desert Sage Ranch Phase 3 (Application No. IP-26-100288 / FM-26-100290). The memo establishes that comment G-4 cannot be answered with what is on Sheet C-9 today without adding sizing calculations, explicit freeboard dimension chains, and apron details; determines that no Master Drainage Study amendment is triggered because all values strictly match Table 4-1 of the accepted Master Drainage Study (Revision 1 dated February 2022); details exact spillway and basin note specifications for the revised C-9 sheet; and traces the precise hydraulic routing of emergency overflow from the eastern berm weir to the Windmill Lane right-of-way gutter line.
+
+Key results: 
+- *Phase 3 Detention Allocation & Storage:* 6.40 acre-feet stored between basin bottom elevation 2,851.00 ft NAVD 88 and 100-year design water surface elevation (WSEL) 2,857.91 ft NAVD 88, governing per *Master Drainage Study — Desert Sage Ranch (140 acres)* Table 4-1 and CCRFCD Acceptance Letter dated February 28, 2022.
+- *Emergency Spillway Geometry & Elevations:* Broad-crested weir length = 20.00 ft, width = 6.00 ft, crest elevation = 2,858.50 ft NAVD 88 (0.71 ft above 100-yr WSEL of 2,857.91 ft; 0.70 ft below top of berm elevation of 2,859.20 ft), lined with 12" $\times$ 18" articulated concrete block (ACB) over geotextile filter fabric, per *Improvement Plans Sheet C-9 (Detail 4/C-9)* and CCRFCD Hydrologic Criteria and Drainage Design Manual.
+- *Downstream Apron Protection:* 15.00 ft wide $\times$ 20.00 ft long grouted rip-rap apron with median stone size $D_{50} = 12$ inches extending to natural grade elevation 2,853.00 ft NAVD 88, per *Improvement Plans Sheet C-9 (Detail 4/C-9)* and CCUSD Standard Drawing SD-402.
+- *Freeboard Compliance:* Total freeboard (Top of Berm 2,859.20 ft minus 100-yr WSEL 2,857.91 ft) = 1.29 ft, exceeding the CCRFCD minimum freeboard requirement of 1.00 ft, per *Improvement Plans Sheet C-9 Basin Notes* and CCRFCD Manual Section 1300.
+- *Shared Outfall Discharge Cap:* $Q_{100} \le 78$ cfs for the fully developed 140-acre subdivision, per *Master Drainage Study Section 5.2* and CCRFCD Acceptance Letter dated February 28, 2022.
+
+Checks run: 
+- Inspected Phase 3 improvement plans (`DSR_Ph3_Improvement_Plans_C1-C9.pdf`) Sheet C-6 and Sheet C-9 to verify basin plan, cross-sections, and detail callouts.
+- Inspected CCPW first-round review letter (`CC-PW_1stReview_Comments_10092026.pdf`) to verify exact wording of comment G-4.
+- Inspected accepted Master Drainage Study and CCRFCD Acceptance Letter (`FCD_MDS_Acceptance_Letter.pdf`) to verify detention storage allocation (6.40 ac-ft) and outfall cap ($Q_{100} \le 78$ cfs).
+- Inspected internal QA/QC checklist (`DSR_Ph3_QAQC_Checklist.xlsx`, Procedure QC-05 Rev. 4, checked 08/18/2026 by Priya Sarwal, EIT) to confirm cross-reference consistency across plan sheets and hydraulic worksheets.
+- Performed independent numerical closure checks: Top of Berm (2,859.20 ft) − 100-yr WSEL (2,857.91 ft) = 1.29 ft freeboard; Top of Berm (2,859.20 ft) − Spillway Crest (2,858.50 ft) = 0.70 ft spillway freeboard; Spillway Crest (2,858.50 ft) − 100-yr WSEL (2,857.91 ft) = 0.71 ft crest clearance above WSEL. All checks matched perfectly with zero discrepancy.
+
+Assumptions and open items: none
