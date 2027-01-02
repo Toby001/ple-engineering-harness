@@ -1,0 +1,19 @@
+Deliverables:
+- `/filesystem/Halbray_Backfeed_Reply.docx`: Formal Microsoft Word engineering letter from the Alleniom Utilities DER Program Office to Imogen Strathe (Halbray Community Solar LP) replying to the 07/09/2025 pre-PTO backfeed request for Halbray Field Solar Site 3 (PXA-2024-0002, Feeder ALN-159), confirming the requested 07/29/2025 backfeed date subject to AHJ final inspection approval, and detailing the complete engineering basis, utility record status, and pre-backfeed prerequisites.
+- OpenProject Work Package #47 in project `DER Program Backlog Review` (Project ID 3): Task item created to track and list all pre-PTO backfeed settlement requirements for Halbray Field Solar Site 3 (PXA-2024-0002).
+
+Key results:
+- **Backfeed Date Confirmation**: 07/29/2025 is confirmed and approved, **strictly conditional upon** the successful passage and formal sign-off of the Kelloway Township final electrical inspection on 07/24/2025. Governing clause: Kelloway Township Electrical Permit EP-25-0418 / NFPA 70 (NEC) 2023 statutory mandate (*"No permitted work shall be energized before final approval"*).
+- **Utility Infrastructure Readiness (as of 07/14/2025)**: All utility-side items are fully complete and accepted: SCADA/RTU installed and point-to-point test accepted on 07/02/2025 per TCS-02 §3.6; POI Recloser settings and protection study issued on 06/16/2025 per DPS-07 §5.1; POI Recloser site acceptance completed on 07/07/2025 per DPS-07 §6.2; Revenue meter RM-0002 set on 07/08/2025 per ISA.
+- **Electrical Design & Rating Compliance**: Facility capacity 2.3 MW ac (2,300 kW, four inverter skids: eight NG-XT-225 and four NG-XT-125); Step-up transformer T-1 2,500 kVA (13.2 kV grounded wye primary to 800Y/462 V secondary, 5.75% impedance); Switchboard CSB-1 available short-circuit fault current 31.4 kA vs 65 kA equipment rating (51.7% thermal/dynamic withstand margin); Grounding electrode resistance 3.1 $\Omega$ (measured 06/20/2025). Governing standard: NFPA 70 (NEC) 2023 / DIS-01 Rev 4 / equipment schedules (Drawings E-201 & E-301 Rev B).
+- **Operational & ISA Conditions**: Pre-PTO backfeed requires a utility switching order executed by Distribution Operations on Feeder ALN-159. Inverters must remain electrically disabled and non-parallel per the ISA-Halbray-Field-Site-3 pre-PTO backfeed term.
+
+Checks run:
+- Inspected PDF records for Halbray (`Correspondence/2025-07-09_Halbray_Backfeed_Request.pdf`, `Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf`, `Correspondence/2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf`, `Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf`) and verified data consistency.
+- Inspected equipment schedule spreadsheets (`Equipment/PXA-2024-0002_Halbray_Equipment_Schedule.xlsx`, `Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx`) and verified transformer full-load currents ($I_{\text{primary}} = 109\text{ A}$, $I_{\text{secondary}} = 1,804\text{ A}$), short-circuit rating (31.4 kA vs 65 kA, 51.7% margin), and grounding resistance (3.1 $\Omega$).
+- Verified date feasibility: AHJ inspection on 07/24/2025 precedes requested backfeed on 07/29/2025 by 5 calendar days, confirming scheduling logistics while respecting permit hold constraints.
+- Inspected OpenProject project `DER Program Backlog Review` via API and verified creation and correct attributes of Work Package #47.
+- Re-opened and inspected generated Word document `/filesystem/Halbray_Backfeed_Reply.docx` via python-docx to ensure structural integrity, complete text coverage, and professional typography.
+
+Assumptions and open items:
+- none
